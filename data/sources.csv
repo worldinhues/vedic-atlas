@@ -1,0 +1,43 @@
+file,url,what
+raw/rigveda_aufrecht.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_Rgveda-edAufrecht.txt,"Rigveda (Śākala Saṃhitā, ed. Aufrecht)"
+raw/samaveda_kauthuma.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_sAmavedasaMhitA.txt,Sāmaveda (Kauthuma Saṃhitā)
+raw/atharvaveda_saunaka.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm,Atharvaveda (Śaunaka Saṃhitā)
+raw/yajurveda_maitrayani.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/maitrs_au.htm,Yajurveda (Maitrāyaṇī Saṃhitā)
+raw/later/sa_paJcaviMzabrAhmaNa.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_paJcaviMzabrAhmaNa.txt,Pañcaviṃśa Brāhmaṇa
+raw/later/sa_kauSItakibrAhmaNa.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kauSItakibrAhmaNa.txt,Kauṣītaki Brāhmaṇa
+raw/later/sa_gopathabrAhmaNa.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gopathabrAhmaNa.txt,Gopatha Brāhmaṇa
+raw/later/sb_01_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_01_u.htm,Śatapatha Brāhmaṇa 1
+raw/later/sb_02_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_02_u.htm,Śatapatha Brāhmaṇa 2
+raw/later/sb_03_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_03_u.htm,Śatapatha Brāhmaṇa 3
+raw/later/sb_04_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_04_u.htm,Śatapatha Brāhmaṇa 4
+raw/later/sb_05_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_05_u.htm,Śatapatha Brāhmaṇa 5
+raw/later/sb_06_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_06_u.htm,Śatapatha Brāhmaṇa 6
+raw/later/sb_07_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_07_u.htm,Śatapatha Brāhmaṇa 7
+raw/later/sb_08_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_08_u.htm,Śatapatha Brāhmaṇa 8
+raw/later/sb_09_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_09_u.htm,Śatapatha Brāhmaṇa 9
+raw/later/sb_10_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_10_u.htm,Śatapatha Brāhmaṇa 10
+raw/later/sb_11_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_11_u.htm,Śatapatha Brāhmaṇa 11
+raw/later/sb_13_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_13_u.htm,Śatapatha Brāhmaṇa 13
+raw/later/sb_14_u.htm,https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_14_u.htm,Śatapatha Brāhmaṇa 14
+raw/later/sa_zaGkhAyana-AraNyaka.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zaGkhAyana-AraNyaka.txt,Śāṅkhāyana Āraṇyaka
+raw/later/sa_chAndogyopaniSad-comm.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_chAndogyopaniSad-comm.txt,Chāndogya Upaniṣad (with Śaṅkara; commentary is dropped when parsed)
+raw/later/sa_kathopaniSad.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kathopaniSad.txt,Kaṭha Upaniṣad
+raw/later/sa_zvetAzvataropaniSad.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zvetAzvataropaniSad.txt,Śvetāśvatara Upaniṣad
+raw/later/sa_AzvalAyanazrautasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_AzvalAyanazrautasUtra.txt,Āśvalāyana Śrautasūtra
+raw/later/sa_zAGkhAyanazrautasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zAGkhAyanazrautasUtra.txt,Śāṅkhāyana Śrautasūtra
+raw/later/sa_vaitAnazrautasUtra-vaitAnasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vaitAnazrautasUtra-vaitAnasUtra.txt,Vaitāna Sūtra
+raw/later/sa_AzvalAyanagRhyasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_AzvalAyanagRhyasUtra.txt,Āśvalāyana Gṛhyasūtra
+raw/later/sa_zAGkhAyanagRhyasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_zAGkhAyanagRhyasUtra.txt,Śāṅkhāyana Gṛhyasūtra
+raw/later/sa_jaiminIyagRhyasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_jaiminIyagRhyasUtra.txt,Jaiminīya Gṛhyasūtra
+raw/later/sa_kauzikasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_kauzikasUtra.txt,Kauśika Sūtra
+raw/later/sa_mAnavagRhyasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.txt,Mānava Gṛhyasūtra (saved under a shorter name: Windows path length)
+raw/later/sa_vArAhagRhyasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vArAhagRhyasUtra.txt,Vārāha Gṛhyasūtra
+raw/later/sa_ApastambadharmasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_ApastambadharmasUtra.txt,Āpastamba Dharmasūtra
+raw/later/sa_baudhAyanadharmasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_baudhAyanadharmasUtra.txt,Baudhāyana Dharmasūtra
+raw/later/sa_gautama-dharmasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_gautama-dharmasUtra.txt,Gautama Dharmasūtra
+raw/later/sa_vAsiSThadharmasUtra.txt,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAsiSThadharmasUtra.txt,Vasiṣṭha Dharmasūtra
+raw/geo/ne_50m_land.geojson,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson,Natural Earth land (public domain)
+raw/geo/ne_50m_lakes.geojson,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_lakes.geojson,Natural Earth lakes
+raw/geo/ne_50m_admin_0_boundary_lines_land.geojson,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_boundary_lines_land.geojson,Natural Earth borders
+raw/geo/ne_50m_rivers_lake_centerlines.geojson,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_rivers_lake_centerlines.geojson,Natural Earth rivers (50m)
+raw/geo/ne_10m_rivers_lake_centerlines.geojson,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson,Natural Earth rivers (10m; used for the map)

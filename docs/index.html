@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedic place-name atlas</title>
+<meta name="claude:search" content="An interactive map of the Indian subcontinent showing every place name found in 25 Vedic Sanskrit texts, from the Rigveda to the Dharmasūtras. A time slider steps through twelve layers of composition and the points change, showing the known world spreading from the north-west to the Gaṅgā plain and finally the Deccan. Click any place to read the Sanskrit passages that name it. Also called a historical atlas or timeline map of Vedic geography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0f1a20);--ink:light-dark(#17222a,#e9eef1);--mute:light-dark(#5b6873,#9fb0bb);
+  --line:light-dark(#dfe5e9,#26363f);--panel:light-dark(#f5f7f8,#152229);
+  --sea:light-dark(#cfe3ee,#0b2738);--land:light-dark(#f3e7cc,#2a2b24);--coast:light-dark(#b9a982,#4c4a3c);
+  --river:light-dark(#3d86b8,#5aa6d6);--border:light-dark(#b7aa8b,#545244);--accent:#d9381e;
+  --r0:#7f8c8d;--r1:#8e44ad;--r2:#1f6fb4;--r3:#119aa8;--r4:#7f9a12;--r5:#ef8a00;--r6:#d62728;--r7:#e0378c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Hind,"Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(18px,3vw,40px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 10px;font-weight:700;letter-spacing:-.01em;max-width:22ch}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px}
+p{margin:0 0 10px;max-width:70ch}
+.lede{font-size:17px;color:var(--mute)}
+.lede b{color:var(--ink);font-weight:600}
+header.band{padding-bottom:10px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+#mapbox{position:relative;background:var(--sea);border-radius:6px;overflow:hidden}
+#map{display:block;width:100%;touch-action:manipulation}
+#map text{font-family:Hind,"Noto Sans",system-ui,sans-serif}
+.land{fill:var(--land);stroke:var(--coast);stroke-width:.8}
+.lake{fill:var(--sea);stroke:var(--coast);stroke-width:.5}
+.bord{fill:none;stroke:var(--border);stroke-width:.7;stroke-dasharray:3 3}
+.riv{fill:none;stroke:var(--river);stroke-linecap:round;stroke-linejoin:round}
+.riv.approx{stroke-dasharray:5 4}
+.geo{fill:var(--mute);font-style:italic;font-size:13px;opacity:.85}
+.rlab{fill:var(--river);font-size:13px;font-style:italic;paint-order:stroke;stroke:var(--land);stroke-width:3px}
+.pt{cursor:pointer;stroke:var(--bg);stroke-width:1.5}
+.pt:focus{outline:none}
+.pt:focus-visible,.pt.sel{stroke:var(--ink);stroke-width:3}
+.ring{fill:none;stroke:var(--ink);stroke-width:2}
+.plab{font-size:13px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
+.plab.new{fill:var(--accent)}
+#tip{position:absolute;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:14px;line-height:1.35;box-shadow:0 4px 14px rgba(0,0,0,.18);max-width:260px;display:none;z-index:2}
+#mapnote{position:absolute;left:10px;bottom:8px;font-size:13px;color:var(--mute);background:color-mix(in srgb,var(--sea) 80%,transparent);padding:2px 8px;border-radius:4px;max-width:calc(100% - 20px)}
+/* controls */
+.ctl{margin-top:14px;display:grid;gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+button,select{font:inherit;color:inherit}
+.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:focus-visible,select:focus-visible,input:focus-visible,.tick:focus-visible,.pl:focus-visible,.lrow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+select{min-height:44px;font-size:16px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
+label.chk{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}
+label.chk input{width:20px;height:20px;accent-color:var(--accent)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.seg button{min-height:42px;padding:0 14px;border:0;background:transparent;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#slider{width:100%;height:44px;accent-color:var(--accent);margin:0}
+.ticks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px}
+.tick{border:0;background:none;padding:4px 0 0;cursor:pointer;font-size:13px;line-height:1.15;color:var(--mute);text-align:center;border-top:3px solid var(--line);min-height:44px}
+.tick.on{color:var(--ink);font-weight:600;border-top-color:var(--accent)}
+.tick.past{border-top-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+@media(max-width:700px){.tick span{display:none}.tick{font-size:13px}}
+/* panel */
+aside{background:var(--panel);border-radius:6px;padding:16px;display:grid;gap:14px}
+@media(min-width:901px){aside{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+.when{font-size:13px;color:var(--mute)}
+.big{font-size:40px;font-weight:700;line-height:1}
+.figs{display:flex;gap:22px}
+.figs div span{display:block;font-size:13px;color:var(--mute)}
+.texts{font-size:14px;color:var(--mute)}
+.list{display:grid;gap:2px}
+.pl{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;border:0;background:none;padding:6px 6px;border-radius:6px;cursor:pointer;min-height:44px}
+.pl:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.pl.sel{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.dot{width:12px;height:12px;border-radius:50%}
+.pl b{font-weight:600}.pl small{display:block;color:var(--mute);font-size:13px;line-height:1.25}
+.pl .n{font-variant-numeric:tabular-nums;font-weight:600}
+.new{color:var(--accent);font-weight:600;font-size:13px}
+#detail{display:none;border-top:1px solid var(--line);padding-top:12px}
+#detail h3{margin:0;font-size:22px;line-height:1.15}
+#detail .meta{font-size:14px;color:var(--mute);margin:4px 0 8px}
+.mn{border-top:1px solid var(--line);padding:8px 0;font-size:14px;line-height:1.4}
+.mn .ref{font-weight:600}
+.mn .ctx{font-style:italic;overflow-wrap:anywhere;color:var(--ink);opacity:.9}
+.mn.out{opacity:.45}
+.conf{display:inline-block;font-size:13px;padding:0 8px;border-radius:10px;border:1px solid var(--line)}
+/* layer chart */
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:8px 0 14px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.lrows{display:grid;gap:4px}
+.lrow{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 44px;gap:12px;align-items:center;border:0;background:none;padding:4px 6px;border-radius:6px;cursor:pointer;text-align:left;min-height:40px}
+.lrow:hover{background:color-mix(in srgb,var(--ink) 5%,transparent)}
+.lrow.on{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.lrow .lb{font-size:14px;line-height:1.2}.lrow .lb small{display:block;color:var(--mute);font-size:13px}
+.bar{display:flex;height:22px;border-radius:3px;overflow:hidden;background:var(--line)}
+.bar i{display:block;height:100%}
+.lrow .n{font-size:14px;text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+@media(max-width:600px){.lrow{grid-template-columns:minmax(0,1fr) 40px}.lrow .bar{grid-column:1/-1;grid-row:2}}
+footer{font-size:14px;color:var(--mute)}
+footer p{max-width:90ch}
+#loading{padding:40px 0;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>The Vedic world grows east first, and reaches the south only at the end</h1>
+  <p class="lede">Every place name found in <b>25 Vedic texts</b>, from the oldest Rigveda hymns to the Dharmasūtras, placed in <b>12 layers</b> of composition. Move the slider to watch the map change.</p>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+  <div id="loading">Loading the texts’ places…</div>
+  <div class="grid" id="app" hidden>
+    <div>
+      <div id="mapbox"><svg id="map" role="img" aria-label="Map of the Indian subcontinent with Vedic place names"></svg><div id="tip"></div><div id="mapnote"></div></div>
+      <div class="ctl">
+        <div class="row">
+          <button class="btn" id="play" type="button">Play</button>
+          <div class="seg" role="group" aria-label="What to show">
+            <button type="button" id="m-cum" aria-pressed="true">Everything up to this layer</button>
+            <button type="button" id="m-one" aria-pressed="false">This layer only</button>
+          </div>
+        </div>
+        <input type="range" id="slider" min="1" max="12" step="1" value="1" aria-label="Layer of composition">
+        <div class="ticks" id="ticks"></div>
+        <div class="row">
+          <label for="veda" class="chk" style="gap:10px">Veda
+            <select id="veda">
+              <option value="">All four Vedas</option>
+              <option value="Rigveda">Ṛgveda texts</option>
+              <option value="Samaveda">Sāmaveda texts</option>
+              <option value="Yajurveda">Yajurveda texts</option>
+              <option value="Atharvaveda">Atharvaveda texts</option>
+            </select>
+          </label>
+          <label class="chk"><input type="checkbox" id="low"> Include uncertain and indirect names (Sindhu, Sarasvatī, Niṣāda…)</label>
+        </div>
+      </div>
+    </div>
+    <aside aria-live="polite">
+      <div>
+        <div class="when" id="p-date"></div>
+        <h2 id="p-title"></h2>
+        <div class="texts" id="p-texts"></div>
+      </div>
+      <div class="figs">
+        <div><b class="big" id="f-places"></b><span>places on the map</span></div>
+        <div><b class="big" id="f-new" style="color:var(--accent)"></b><span>named for the first time</span></div>
+      </div>
+      <div id="detail"></div>
+      <div class="list" id="plist"></div>
+    </aside>
+  </div>
+</div></main>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Where each layer looks</h2>
+  <p class="lede" style="font-size:16px">Share of place mentions by region within each layer (that layer only, current filters). Click a row to jump to it on the map.</p>
+  <div class="key" id="key"></div>
+  <div class="lrows" id="lrows"></div>
+</div></section>
+
+<footer class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+  <p><b>How to read it.</b> Dots are approximate centres of the river, people or region a name refers to, many of them debated. Several names often share one centre, and they are spread out a little so each can be clicked. Dot size grows with the number of passages. The order of layers follows mainstream scholarship (Oldenberg, Witzel, Jamison &amp; Brereton, Olivelle) and is broadly agreed; the dates are not, so treat them as rough. The Sāmaveda and Atharvaveda book 20 mostly reuse Rigveda verses.</p>
+  <p><b>Sources.</b> Sanskrit texts from GRETIL (Göttingen). Base map from Natural Earth; the dashed Ghaggar–Hakra (often identified with the Sarasvatī) and Kabul courses are drawn approximately. Names are found by pattern-matching the Sanskrit and checked by hand; a few errors will remain.</p>
+</div></footer>
+
+<script>
+{
+const REG = [
+  ["0 Himalaya","Himalaya","--r0"],
+  ["1 Afghanistan / NW frontier","Afghanistan & NW frontier","--r1"],
+  ["2 Punjab / Indus","Punjab, Indus & Sindh","--r2"],
+  ["3 Haryana: Sarasvatī–Kurukṣetra","Haryana: Sarasvatī–Kurukṣetra","--r3"],
+  ["4 Gaṅgā–Yamunā doab (W. UP)","Gaṅgā–Yamunā doab","--r4"],
+  ["5 Eastern Gaṅgā (E. UP / Bihar / Bengal)","Eastern Gaṅgā: Kosala to Bengal","--r5"],
+  ["6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga)","Central & west: Vindhya, Malwa, Gujarat, Kaliṅga","--r6"],
+  ["7 Deccan / South","Deccan & south","--r7"]
+];
+const REGI = Object.fromEntries(REG.map((r, i) => [r[0], i]));
+const SHORT = {1:["RV 2–7","Early Ṛgveda"],2:["RV 8–9","Middle Ṛgveda"],3:["RV 1","Late Ṛgveda"],4:["RV 10","Latest Ṛgveda"],
+  5:["AV, SV","Atharva & Sāma Saṃhitās"],6:["AV 19–20, YV","Yajus Saṃhitā & Atharva additions"],7:["YV 4","Yajus supplement"],
+  8:["Old Br.","Older Brāhmaṇas"],9:["Young Br.","Younger Brāhmaṇas"],10:["Up.","Āraṇyakas & Upaniṣads"],11:["Sūtras","Sūtras"],12:["Dharma","Dharmasūtras"]};
+const TNAME = {RV:"Ṛgveda Saṃhitā",SV:"Sāmaveda Saṃhitā",AV:"Atharvaveda Saṃhitā (Śaunaka)",MS:"Maitrāyaṇī Saṃhitā (Black Yajurveda)"};
+const GEO_LABELS = [["Hindu Kush",69.2,35.6],["Thar desert",71.2,26.9],["Deccan",77.0,17.2],["Himalaya",80.5,30.6],["Gaṅgā plain",81.6,26.6],
+  ["Arabian Sea",64.5,16.5],["Bay of Bengal",87.5,15.5],["Bengal",89.5,23.6],["Punjab",73.4,31.0],["Malwa",76.2,23.9]];
+const RIV_LABELS = [["Indus","Sindhu",70.6,28.6],["Ganges","Gaṅgā",83.6,25.7],["Yamuna","Yamunā",78.2,27.2],["Sutlej","Śutudrī",74.4,30.6],
+  ["Narmada","Narmadā",76.0,22.3],["Godävari","Godāvarī",80.2,18.2]];
+const EXTRA_RIV = [
+  {n:"Ghaggar–Hakra",r:3,a:1,c:[[[77.0,30.75],[76.4,30.2],[75.75,29.85],[75.0,29.55],[74.3,29.45],[73.6,29.15],[72.9,28.8],[72.0,28.4],[71.2,28.0],[70.5,27.6]]]},
+  {n:"Kabul",r:3,a:1,c:[[[68.6,34.5],[69.2,34.53],[70.0,34.45],[70.45,34.43],[71.0,34.25],[71.6,34.02],[72.23,33.92]]]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+
+let D, G, NL = 12, P = {}, state = {rank: 1, mode: "cum", low: false, veda: "", sel: ""};
+const W = 60, E = 93.5, S = 6.5, N = 38.5, C = Math.cos(23 * Math.PI / 180);
+let k = 1, ox = 0, svgW = 0, svgH = 0, timer = null;
+const px = lon => ox + (lon - W) * C * k, py = lat => (N - lat) * k;
+
+async function getJSON(url, onBytes) {
+  const r = await fetch(url);
+  if (!r.body) return r.json();
+  const rd = r.body.getReader(); const parts = []; let n = 0;
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); n += value.length; onBytes(n); }
+  const all = new Uint8Array(n); let o = 0; for (const p of parts) { all.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(all));
+}
+
+function filtered() {
+  return D.mentions.filter(m => {
+    const pl = P[m[0]];
+    if (!pl) return false;
+    if (!state.low && (pl.confidence === "low" || m[5])) return false;
+    if (state.veda && D.texts[m[2]].veda !== state.veda) return false;
+    return true;
+  });
+}
+
+function compute() {
+  const ms = filtered();
+  const first = {};
+  for (const m of ms) if (!(m[0] in first) || m[1] < first[m[0]]) first[m[0]] = m[1];
+  const inView = ms.filter(m => state.mode === "cum" ? m[1] <= state.rank : m[1] === state.rank);
+  const cnt = {};
+  for (const m of inView) cnt[m[0]] = (cnt[m[0]] || 0) + 1;
+  return {ms, first, cnt};
+}
+
+function pathOf(pts, close) {
+  let s = "";
+  for (let i = 0; i < pts.length; i++) s += (i ? "L" : "M") + px(pts[i][0]).toFixed(1) + " " + py(pts[i][1]).toFixed(1);
+  return s + (close ? "Z" : "");
+}
+
+let baseSVG = "";
+function drawBase() {
+  const box = $("mapbox");
+  svgW = box.clientWidth;
+  const maxH = Math.max(420, Math.min(window.innerHeight * 0.78, 900));
+  k = Math.min(svgW / ((E - W) * C), maxH / (N - S));
+  svgH = (N - S) * k;
+  ox = (svgW - (E - W) * C * k) / 2;
+  const svg = $("map");
+  svg.setAttribute("viewBox", `0 0 ${svgW} ${svgH}`);
+  svg.style.height = svgH + "px";
+  let s = `<rect width="${svgW}" height="${svgH}" fill="var(--sea)"/>`;
+  s += `<path class="land" d="${G.land.map(r => pathOf(r, 1)).join("")}"/>`;
+  s += `<path class="lake" d="${G.lakes.map(r => pathOf(r, 1)).join("")}"/>`;
+  s += `<path class="bord" d="${G.borders.map(r => pathOf(r)).join("")}"/>`;
+  for (const rv of G.rivers.concat(EXTRA_RIV)) {
+    const w = rv.r <= 3 ? 1.8 : rv.r <= 6 ? 1.1 : .7;
+    s += `<path class="riv${rv.a ? " approx" : ""}" stroke-width="${w}" d="${rv.c.map(l => pathOf(l)).join("")}"><title>${esc(rv.n)}${rv.a ? " (approximate course)" : ""}</title></path>`;
+  }
+  const small = svgW < 560;
+  for (const [t, lon, lat] of GEO_LABELS) if (!small || /Sea|Bay|Deccan|Himalaya/.test(t))
+    s += `<text class="geo" x="${px(lon)}" y="${py(lat)}" text-anchor="middle">${esc(t)}</text>`;
+  if (!small) for (const [, sk, lon, lat] of RIV_LABELS)
+    s += `<text class="rlab" x="${px(lon)}" y="${py(lat)}">${esc(sk)}</text>`;
+  s += `<text class="rlab" x="${px(74.6)}" y="${py(29.15)}">${small ? "" : "Sarasvatī?"}</text>`;
+  baseSVG = s;
+}
+
+function regColor(region) { const i = REGI[region]; return `var(${REG[i] ? REG[i][2] : "--r0"})`; }
+
+function draw() {
+  const {first, cnt} = compute();
+  const ids = Object.keys(cnt).filter(id => P[id].lat != null);
+  // screen positions, fan out places sharing a centre
+  const pos = {};
+  const groups = {};
+  for (const id of ids) {
+    const key = Math.round(px(P[id].lon) / 6) + ":" + Math.round(py(P[id].lat) / 6);
+    (groups[key] = groups[key] || []).push(id);
+  }
+  for (const g of Object.values(groups)) {
+    g.sort();
+    g.forEach((id, i) => {
+      let x = px(P[id].lon), y = py(P[id].lat);
+      if (g.length > 1) { const a = i / g.length * 2 * Math.PI - Math.PI / 2, rr = 7 + g.length * 1.6; x += Math.cos(a) * rr; y += Math.sin(a) * rr; }
+      pos[id] = [x, y];
+    });
+  }
+  const order = ids.sort((a, b) => cnt[b] - cnt[a]);
+  let pts = "", rings = "", labs = "";
+  const boxes = [];
+  const rad = id => 4.5 + Math.sqrt(cnt[id]) * 2.2;
+  for (const id of order.slice().reverse()) {
+    const [x, y] = pos[id], r = rad(id), pl = P[id];
+    const isNew = state.mode === "cum" ? first[id] === state.rank : first[id] === state.rank;
+    if (isNew) rings += `<circle class="ring" cx="${x}" cy="${y}" r="${r + 3.5}"/>`;
+    pts += `<circle class="pt${state.sel === id ? " sel" : ""}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(pl.name)}, ${cnt[id]} passages" cx="${x}" cy="${y}" r="${r}" fill="${regColor(pl.region)}"/>`;
+  }
+  // labels: biggest first, skip when they would overlap
+  const fs = 13;
+  for (const id of order) {
+    const [x, y] = pos[id], r = rad(id), pl = P[id];
+    const isNew = first[id] === state.rank;
+    if (cnt[id] < 2 && !isNew && state.sel !== id && order.length > 25) continue;
+    const w = pl.name.length * fs * .55 + 4, bx = x + r + 3, by = y - fs * .6;
+    const b = [bx, by, bx + w, by + fs * 1.2];
+    if (b[2] > svgW) { b[0] = x - r - 3 - w; b[2] = x - r - 3; }
+    if (boxes.some(o => !(b[2] < o[0] || b[0] > o[2] || b[3] < o[1] || b[1] > o[3]))) continue;
+    if (order.some(o => o !== id && pos[o][0] > b[0] - 2 && pos[o][0] < b[2] + 2 && Math.abs(pos[o][1] - (b[1] + b[3]) / 2) < 6)) continue;
+    boxes.push(b);
+    labs += `<text class="plab${isNew ? " new" : ""}" x="${b[0] + 2}" y="${y + fs * .35}">${esc(pl.name)}</text>`;
+  }
+  $("map").innerHTML = baseSVG + rings + pts + labs;
+  const nNew = ids.filter(id => first[id] === state.rank).length;
+  $("mapnote").textContent = state.mode === "cum"
+    ? `Up to: ${SHORT[state.rank][1]} · ringed = first named in this layer`
+    : `Only: ${SHORT[state.rank][1]} · ringed = first named here`;
+  panel(ids, cnt, first, nNew);
+  chart();
+}
+
+function panel(ids, cnt, first, nNew) {
+  const L = D.layers[state.rank - 1];
+  $("p-date").textContent = `Layer ${state.rank} of ${NL} · ${L.date} BCE`;
+  $("p-title").textContent = SHORT[state.rank][1];
+  const texts = L.texts.filter(t => !state.veda || D.texts[t].veda === state.veda).map(t => TNAME[t] || D.texts[t].name);
+  const extra = L.labels.filter(l => l !== SHORT[state.rank][1]);
+  $("p-texts").textContent = (texts.length ? texts.join(" · ") : "No texts of this Veda in this layer") + (extra.length ? ` — ${extra.join("; ")}` : "");
+  $("f-places").textContent = ids.length;
+  $("f-new").textContent = nNew;
+  const order = ids.slice().sort((a, b) => (REGI[P[a].region] - REGI[P[b].region]) || (cnt[b] - cnt[a]));
+  let lastR = -1;
+  $("plist").innerHTML = order.length ? order.map(id => {
+    const pl = P[id], ri = REGI[pl.region];
+    const head = ri !== lastR ? `<div class="when" style="margin-top:8px">${esc(REG[ri][1])}</div>` : "";
+    lastR = ri;
+    return head + `<button type="button" class="pl${state.sel === id ? " sel" : ""}" data-id="${esc(id)}"><i class="dot" style="background:${regColor(pl.region)}"></i><span><b>${esc(pl.name)}</b>${first[id] === state.rank ? ' <span class="new">new</span>' : ""}<small>${esc(pl.modern_identification)}</small></span><span class="n">${cnt[id]}</span></button>`;
+  }).join("") : `<p class="when">No place names in this layer with the current filters.</p>`;
+  detail();
+}
+
+function detail() {
+  const box = $("detail");
+  const pl = P[state.sel];
+  if (!pl) { box.style.display = "none"; box.innerHTML = ""; return; }
+  const ms = D.mentions.filter(m => m[0] === state.sel && (!state.veda || D.texts[m[2]].veda === state.veda)).sort((a, b) => a[1] - b[1]);
+  const inT = m => state.mode === "cum" ? m[1] <= state.rank : m[1] === state.rank;
+  const shown = ms.slice(0, 80);
+  box.style.display = "block";
+  box.innerHTML = `<div class="row" style="justify-content:space-between;gap:8px"><h3>${esc(pl.name)}</h3><button type="button" class="btn ghost" id="close">Close</button></div>
+    <div class="meta">${esc(pl.modern_identification)} · ${esc(pl.type)} · <span class="conf">${esc(pl.confidence)} confidence</span></div>
+    ${pl.note ? `<p style="font-size:14px">${esc(pl.note)}</p>` : ""}
+    ${pl.lat == null ? `<p class="when">No fixed location, so it is not on the map.</p>` : ""}
+    <div class="when">${ms.length} passage${ms.length === 1 ? "" : "s"}, oldest first; faded ones are outside the current view</div>
+    ${shown.map(m => `<div class="mn${inT(m) ? "" : " out"}"><span class="ref">${esc(m[3])}</span> · ${esc(SHORT[m[1]][1])} · ${esc(TNAME[m[2]] || D.texts[m[2]].name)}${m[5] ? `<div class="when">Indirect: ${esc(m[5])}</div>` : ""}<div class="ctx">${esc(m[4])}</div></div>`).join("")}
+    ${ms.length > shown.length ? `<p class="when">…and ${ms.length - shown.length} more in outputs/location_mentions.csv</p>` : ""}`;
+  $("close").onclick = () => { state.sel = ""; save(); draw(); };
+}
+
+function chart() {
+  const ms = filtered();
+  const rows = D.layers.map(L => {
+    const c = new Array(REG.length).fill(0);
+    for (const m of ms) if (m[1] === L.rank) { const i = REGI[P[m[0]].region]; if (i != null) c[i]++; }
+    const tot = c.reduce((a, b) => a + b, 0);
+    return {L, c, tot};
+  });
+  $("lrows").innerHTML = rows.map(({L, c, tot}) =>
+    `<button type="button" class="lrow${L.rank === state.rank ? " on" : ""}" data-rank="${L.rank}"><span class="lb">${esc(SHORT[L.rank][1])}<small>${esc(L.date)} BCE</small></span>
+     <span class="bar" aria-label="${c.map((v, i) => v ? `${REG[i][1]} ${v}` : "").filter(Boolean).join(", ")}">${tot ? c.map((v, i) => v ? `<i style="width:${(v / tot * 100).toFixed(2)}%;background:var(${REG[i][2]})" title="${esc(REG[i][1])}: ${v}"></i>` : "").join("") : ""}</span>
+     <span class="n">${tot}</span></button>`).join("");
+}
+
+function setRank(r) {
+  state.rank = Math.max(1, Math.min(NL, r));
+  $("slider").value = state.rank;
+  document.querySelectorAll(".tick").forEach(t => { const tr = +t.dataset.rank; t.classList.toggle("on", tr === state.rank); t.classList.toggle("past", tr < state.rank); });
+  save(); draw();
+}
+function setMode(m) { state.mode = m; $("m-cum").setAttribute("aria-pressed", m === "cum"); $("m-one").setAttribute("aria-pressed", m === "one"); save(); draw(); }
+function stop() { clearInterval(timer); timer = null; $("play").textContent = "Play"; }
+function save() {
+  try { localStorage.setItem("vedic-atlas", JSON.stringify(state)); } catch (e) {}
+  // Mirror the view in the address (#layer=9&mode=one&low=1&veda=…&place=…) so it can be shared.
+  const q = new URLSearchParams({layer: state.rank});
+  if (state.mode === "one") q.set("mode", "one");
+  if (state.low) q.set("low", "1");
+  if (state.veda) q.set("veda", state.veda);
+  if (state.sel) q.set("place", state.sel);
+  try { history.replaceState(null, "", "#" + q); } catch (e) {}
+}
+function fromHash() {
+  const q = new URLSearchParams(location.hash.slice(1));
+  if (!q.has("layer")) return null;
+  return {rank: q.get("layer"), mode: q.get("mode"), low: q.get("low") === "1", veda: q.get("veda"), sel: q.get("place")};
+}
+
+function bind() {
+  $("slider").max = NL;
+  $("ticks").style.gridTemplateColumns = `repeat(${NL},minmax(0,1fr))`;
+  $("ticks").innerHTML = D.layers.map(L => `<button type="button" class="tick" data-rank="${L.rank}" title="${esc(SHORT[L.rank][1])}, ${esc(L.date)} BCE">${esc(SHORT[L.rank][0])}<span><br>${esc(L.date.replace("c. ", ""))}</span></button>`).join("");
+  $("ticks").onclick = e => { const b = e.target.closest(".tick"); if (b) { stop(); setRank(+b.dataset.rank); } };
+  $("slider").oninput = e => { stop(); setRank(+e.target.value); };
+  $("m-cum").onclick = () => setMode("cum");
+  $("m-one").onclick = () => setMode("one");
+  $("veda").onchange = e => { state.veda = e.target.value; save(); draw(); };
+  $("low").onchange = e => { state.low = e.target.checked; save(); draw(); };
+  $("play").onclick = () => {
+    if (timer) return stop();
+    if (state.rank >= NL) setRank(1);
+    $("play").textContent = "Pause";
+    timer = setInterval(() => { if (state.rank >= NL) return stop(); setRank(state.rank + 1); }, 1700);
+  };
+  const pick = id => { state.sel = state.sel === id ? "" : id; save(); draw(); if (state.sel && window.innerWidth <= 900) $("detail").scrollIntoView({block: "nearest"}); };
+  const map = $("map"), tip = $("tip");
+  map.addEventListener("click", e => { const c = e.target.closest(".pt"); if (c) pick(c.dataset.id); });
+  map.addEventListener("keydown", e => { const c = e.target.closest(".pt"); if (c && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(c.dataset.id); } });
+  map.addEventListener("pointermove", e => {
+    const c = e.target.closest(".pt");
+    if (!c) { tip.style.display = "none"; return; }
+    const pl = P[c.dataset.id], rb = $("mapbox").getBoundingClientRect();
+    tip.textContent = "";
+    const b = document.createElement("b"); b.textContent = pl.name; tip.append(b, document.createElement("br"), pl.modern_identification + " · " + c.getAttribute("aria-label").split(", ").pop());
+    tip.style.display = "block";
+    const x = e.clientX - rb.left + 14, y = e.clientY - rb.top + 14;
+    tip.style.left = Math.min(x, rb.width - tip.offsetWidth - 8) + "px";
+    tip.style.top = Math.min(y, rb.height - tip.offsetHeight - 8) + "px";
+  });
+  map.addEventListener("pointerleave", () => tip.style.display = "none");
+  $("plist").onclick = e => { const b = e.target.closest(".pl"); if (b) pick(b.dataset.id); };
+  $("lrows").onclick = e => { const b = e.target.closest(".lrow"); if (b) { stop(); setRank(+b.dataset.rank); $("mapbox").scrollIntoView({block: "nearest"}); } };
+  document.addEventListener("keydown", e => {
+    if (e.target.closest("input,select,textarea")) return;
+    if (e.key === "ArrowRight") { stop(); setRank(state.rank + 1); }
+    if (e.key === "ArrowLeft") { stop(); setRank(state.rank - 1); }
+  });
+  $("key").innerHTML = REG.map(r => `<span><i class="dot" style="background:var(${r[2]})"></i>${esc(r[1])}</span>`).join("");
+  const ro = new ResizeObserver(() => { if ($("mapbox").clientWidth !== svgW) { drawBase(); draw(); } });
+  ro.observe($("mapbox"));
+}
+
+function start(saved) {
+  let s = fromHash() || (saved && saved.rank ? saved : null);
+  if (!s) { try { s = JSON.parse(localStorage.getItem("vedic-atlas") || "null"); } catch (e) {} }
+  if (s) Object.assign(state, {rank: +s.rank || 1, mode: s.mode === "one" ? "one" : "cum", low: !!s.low, veda: s.veda || "", sel: s.sel || ""});
+  $("veda").value = state.veda; $("low").checked = state.low;
+  $("m-cum").setAttribute("aria-pressed", state.mode === "cum"); $("m-one").setAttribute("aria-pressed", state.mode === "one");
+  bind(); drawBase(); setRank(state.rank);
+  window.claude?.hot?.snapshot?.(() => state);
+}
+
+(async () => {
+  try {
+    let a = 0, b = 0;
+    const show = () => $("loading").textContent = `Loading the texts’ places… ${Math.round((a + b) / 1024)} KB received`;
+    [D, G] = await Promise.all([getJSON("map_data.json", n => { a = n; show(); }), getJSON("geo.json", n => { b = n; show(); })]);
+    for (const p of D.places) P[p.id] = p;
+    NL = D.layers.length;
+    $("loading").remove(); $("app").hidden = false;
+    const h = window.claude?.hot;
+    if (h?.ready) h.ready(start); else start(h?.data ?? {});
+  } catch (e) {
+    $("loading").textContent = "The map data could not be loaded: " + e.message;
+  }
+})();
+}
+</script>
+</body>
+</html>

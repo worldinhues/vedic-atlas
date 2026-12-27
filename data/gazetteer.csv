@@ -1,0 +1,91 @@
+id,name,modern_identification,type,region,lat,lon,confidence,pattern,note
+sindhu,Sindhu,Indus river,river,2 Punjab / Indus,30.0,71.0,low,"sindhu(?:ḥ|r|s|m|ṃ|nā)\b|sindhave\b|sindhoḥ|sindhor\b|sindhos\b|sindhau\b|sindho\b","Singular forms only; plural sindhavaḥ = 'rivers' in general is excluded. Even the singular often means 'river' or 'sea'."
+vitasta,Vitastā,Jhelum,river,2 Punjab / Indus,33.0,73.6,high,"vitast(?:ā|ay|ām)",Nadīstuti RV 10.75.5
+asikni,Asiknī,Chenab,river,2 Punjab / Indus,32.4,74.0,medium,"asikn(?:ī|y)",Also the adjective 'black/night'
+parusni,Paruṣṇī,Ravi,river,2 Punjab / Indus,31.5,74.3,high,"paruṣṇ",Battle of the Ten Kings (RV 7.18)
+vipas,Vipāś,Beas,river,2 Punjab / Indus,31.4,75.4,high,"vipā(?:ṭ|ś|ḍ|c|ṣ)\b|vipāś",RV 3.33 with Śutudrī
+sutudri,Śutudrī,Sutlej,river,2 Punjab / Indus,30.9,76.2,high,"śutudr|chutudr",RV 3.33 (sandhi form chutudrī)
+marudvrdha,Marudvṛdhā,Maruwardwan? (Kashmir) - uncertain,river,2 Punjab / Indus,33.5,75.5,medium,"marudvṛdhe\b",Only the feminine dative of RV 10.75.5; the adjective 'strengthened by the Maruts' is excluded
+arjikiya,Ārjīkīyā,Haro or Poonch? - uncertain,river,2 Punjab / Indus,33.8,73.0,high,"ārjīkīy",
+susoma,Suṣomā,Soan river,river,2 Punjab / Indus,33.4,72.8,medium,"suṣom(?:ayā|e|ām)\b",Also the adjective 'having good soma'
+usinara,Uśīnara,Uśīnaras (people) - Punjab,people,2 Punjab / Indus,31.0,74.5,high,"uśīnar|auśīnar|(?:sa)?vaśośīnar",
+pakhta,Pakhta,Pakhtas (people) - NW frontier (cf. Pashtun?),people,1 Afghanistan / NW frontier,33.0,70.5,medium,"pakth",Identification debated
+bhalana,Bhalāna,Bhalānas (people) - Bolan pass?,people,1 Afghanistan / NW frontier,29.5,67.5,medium,"bhalān",Identification debated
+kubha,Kubhā,Kabul river,river,1 Afghanistan / NW frontier,34.5,69.2,high,"kubh(?:ā|ām|ayā|āyā|āyāḥ)\b",
+krumu,Krumu,Kurram river,river,1 Afghanistan / NW frontier,33.4,70.1,high,"krum(?:u|um|uṃ)\b",
+gomati,Gomatī,Gomal river,river,1 Afghanistan / NW frontier,32.0,69.5,high,"gomat(?:īṃ|īm) krum",Matched only next to Krumu (RV 10.75.6); elsewhere gomatī = 'rich in cows'
+mehatnu,Mehatnu,Afghan tributary of the Kabul? - uncertain,river,1 Afghanistan / NW frontier,34.3,70.0,high,"mehatn",
+suvastu,Suvāstu,Swat river,river,1 Afghanistan / NW frontier,35.2,72.4,high,"suvāst",
+trstama,Tṛṣṭāmā,Afghan river - uncertain,river,1 Afghanistan / NW frontier,34.0,69.0,high,"tṛṣṭām",
+susartu,Susartu,Afghan river - uncertain,river,1 Afghanistan / NW frontier,34.0,69.0,high,"susart",
+rasa,Rasā,Afghan river (Ranhā?) / mythic boundary river,river,1 Afghanistan / NW frontier,34.0,68.0,medium,"rasām\b|rasāyā|rasayā\b|rasānitabh",Bare rasā is excluded (rasa = 'sap/juice')
+svetya,Śvetyā,Afghan river - uncertain,river,1 Afghanistan / NW frontier,34.0,69.0,low,"śvety(?:ā|ayā)\b",Also 'white'
+sarayu,Sarayu,Harirud (Afghanistan) or Ghaghara (UP) - disputed,river,1 Afghanistan / NW frontier,34.3,64.0,medium,"saray(?:u|ū|v|oḥ|or\b)",Region is disputed: many place the RV Sarayu in Afghanistan; the later Sarayū is in eastern UP
+anitabha,Anitabhā,Afghan river - uncertain,river,1 Afghanistan / NW frontier,34.0,69.0,high,"anitabh|rasānitabh",RV 5.53.9 (sandhi rasānitabhā)
+hariyupiya,Hariyūpīyā,Uncertain (Zhob or Iryab?),place,1 Afghanistan / NW frontier,31.3,69.4,medium,"d?hariyūpīy",
+yavyavati,Yavyāvatī,Zhob river? - uncertain,river,1 Afghanistan / NW frontier,31.3,69.4,medium,"yavyāvat",
+gandhari,Gandhāri,Gandhāra (Peshawar valley),people,1 Afghanistan / NW frontier,34.0,71.6,high,"gandhār|gāndhār",
+balhika,Balhika,Bactria (N. Afghanistan),people,1 Afghanistan / NW frontier,36.7,66.9,high,"balhik|bālhik|bāhlik",
+mujavant,Mūjavant,Mountain/people of the Hindukush–Pamir,mountain,1 Afghanistan / NW frontier,35.5,71.0,high,"mūjavat|mūjavant|maujavat",Source of the best soma
+mahavrsa,Mahāvṛṣa,Mahāvṛṣas (people) - NW,people,1 Afghanistan / NW frontier,32.0,70.0,low,"mahāvṛṣ",Could be the adjective 'great bull'
+sarasvati,Sarasvatī,Sarasvatī (Ghaggar–Hakra?) / goddess,river,3 Haryana: Sarasvatī–Kurukṣetra,30.0,76.0,low,"sarasvat(?:ī|i\b|y)","River AND goddess; in the YV and AV mostly the goddess. Masculine Sarasvant excluded"
+drsadvati,Dṛṣadvatī,Chautang? (Haryana),river,3 Haryana: Sarasvatī–Kurukṣetra,29.8,76.5,high,"dṛṣadvat",
+apaya,Āpayā,Small river near Kurukṣetra,river,3 Haryana: Sarasvatī–Kurukṣetra,29.9,76.8,high,"āpayāy",
+saryanavant,Śaryaṇāvant,Lake/region near Kurukṣetra,place,3 Haryana: Sarasvatī–Kurukṣetra,29.9,76.8,high,"śaryaṇāva",
+kuruksetra,Kurukṣetra,Kurukshetra,place,3 Haryana: Sarasvatī–Kurukṣetra,29.97,76.85,high,"kurukṣetr",
+kuru,Kuru,Kurus (people/realm) - Haryana & W. UP,people,3 Haryana: Sarasvatī–Kurukṣetra,29.5,77.0,high,"kuruśravaṇ|kurupañcāl|kauravy|kurūṇ|kuravaḥ|kuravo\b",
+srnjaya,Sṛñjaya,Sṛñjayas (people) - Haryana/Punjab,people,3 Haryana: Sarasvatī–Kurukṣetra,30.0,76.0,medium,"sṛñjay|sārñjay",
+yamuna,Yamunā,Yamuna,river,4 Gaṅgā–Yamunā doab (W. UP),27.5,78.0,high,"yamun|yāmun",
+ganga,Gaṅgā,Ganges,river,4 Gaṅgā–Yamunā doab (W. UP),26.5,80.5,high,"gaṅg|gāṅg",
+amsumati,Aṃśumatī,Yamuna? (RV 8.96) - uncertain,river,4 Gaṅgā–Yamunā doab (W. UP),28.0,77.5,low,"aṃśumat(?:ī|y)",Also 'rich in soma shoots'
+pancala,Pañcāla,Pañcālas (people) - central Doab,people,4 Gaṅgā–Yamunā doab (W. UP),27.4,79.6,high,"(?:kuru)?pañcāl|pāñcāl",Also counted inside the compound kurupañcāla
+naimisa,Naimiṣa,Naimisharanya (Sitapur),place,4 Gaṅgā–Yamunā doab (W. UP),27.35,80.48,high,"naimiṣ",
+khandava,Khāṇḍava,Khandava forest (Delhi area),place,4 Gaṅgā–Yamunā doab (W. UP),28.6,77.2,high,"khāṇḍav",
+kikata,Kīkaṭa,Kīkaṭas - usually equated with Magadha (Bihar),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),25.0,85.5,medium,"kīkaṭ",Identification with Magadha is traditional but debated
+magadha,Magadha,Magadha (south Bihar),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),25.0,85.5,medium,"magadh|māgadh",māgadha in YV lists can mean 'bard'
+anga,Aṅga,Aṅga (east Bihar),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),25.25,87.0,high,"'ṅgebhyo magadh|aṅgebhyo magadh|aṅga ?magadh|āṅgamagadh",Only next to Magadha (AV 5.22.14; BDS aṅga-magadhāḥ); elsewhere aṅga = 'limb'
+videha,Videha,Videha (N. Bihar / Mithila),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),26.6,85.9,high,"(?:kosala|kauśala|kośala|kāśi)?videh|(?:kosala)?videgh|vaideh(?!ak)","ŚB 1.4.1 spells it Videgha (Videgha Māthava)"
+kosala,Kosala,Kosala (E. UP),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),26.8,82.2,high,"kosal|kośal|kausaly|kauśaly|kausalāḥ|kauśalāḥ|kāśikauśal|kāśikosal|kāśivideh",
+kasi,Kāśi,Kāśi (Varanasi),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),25.3,83.0,medium,"kāśayaḥ|kāśīn|kāśyā\b|kāśiṣu|kāśy(?:a|o|aḥ)\b|kāśikauśal|kāśikosal|kāśivideh",
+sadanira,Sadānīrā,Gandak river,river,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),26.0,84.9,high,"sadānīr",
+pundra,Puṇḍra,Puṇḍras (people) - N. Bengal,people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),24.9,89.3,high,"puṇḍr|pauṇḍr",
+cedi,Cedi,Cedis (people) - Bundelkhand,people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),24.5,79.5,high,"caidy|cedi(?:ṣu|bhyaḥ|bhyo)",Kaśu Caidya in RV 8.5.37-39
+nisada,Niṣāda,Niṣādas (forest/hill peoples) - mostly central India,people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),23.5,80.0,low,"n(?:a)?iṣād(?!ay|y)",Not a fixed location: a generic name for non-Aryan forest peoples
+vindhya,Vindhya,Vindhya range,mountain,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),23.5,78.5,high,"vindhy",
+narmada,Narmadā,Narmada,river,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),22.7,77.0,high,"narmad",
+vidarbha,Vidarbha,Vidarbha (E. Maharashtra),people,7 Deccan / South,20.7,77.7,high,"vidarbh|vaidarbh",
+andhra,Andhra,Andhras (people) - Godavari/Krishna,people,7 Deccan / South,16.5,80.6,high,"āndhr|andhrā",
+sabara,Śabara,Śabaras (people) - E. Deccan,people,7 Deccan / South,19.5,83.0,high,"śabar",
+pulinda,Pulinda,Pulindas (people) - Vindhya/Deccan,people,7 Deccan / South,21.0,78.0,high,"pulind",
+daksinapatha,Dakṣiṇāpatha,The Deccan ('southern road'),place,7 Deccan / South,18.0,77.0,high,"dakṣiṇāpath",
+himavant,Himavant,Himalaya,mountain,0 Himalaya,31.0,78.0,high,"himavat|himavant|haimavat",haimavata = 'from the Himalaya'
+trikakud,Trikakud,A Himalayan peak (Trikuta?),mountain,0 Himalaya,33.0,74.9,high,"traikakud|traikakubh",
+navaprabhramsana,Nāvaprabhraṃśana,Himalayan peak ('where the ship slid down'),mountain,0 Himalaya,32.0,77.0,high,"nāvaprabhraṃś",
+samudra,Samudra,Ocean / sea - often the cosmic or heavenly ocean,water,9 Indeterminate,,,low,"samudr",Kept for completeness; left out of regional totals
+kamboja,Kamboja,Kambojas - NE Afghanistan,people,1 Afghanistan / NW frontier,35.0,69.5,high,"kamboj|kāmboj",
+kekaya,Kekaya,Kekayas - Jhelum-Chenab doab,people,2 Punjab / Indus,32.6,73.4,high,"kekay|kaikey",
+madra,Madra,Madras - Sialkot region (Uttara-Madra beyond the Himalaya),people,2 Punjab / Indus,32.5,74.5,medium,"(?:uttara)?madr(?:a|ā|e|ebh)",
+sauvira,Sauvīra,Sauvīras - lower Indus (Sindh),people,2 Punjab / Indus,26.0,68.5,high,"(?:sindhu)?sauvīr",
+aratta,Āraṭṭa,Āraṭṭas - Punjab,people,2 Punjab / Indus,31.5,73.5,high,"āraṭṭ",Listed as a mixed/impure land in BDS 1.2.14
+vinasana,Vinaśana,Where the Sarasvatī disappears in the desert,place,3 Haryana: Sarasvatī–Kurukṣetra,29.3,74.9,medium,"vinaśan",West boundary of Āryāvarta (BDS); vinaśana can also mean 'destruction'
+plaksa,Plakṣa Prāsravaṇa,Source of the Sarasvatī (Siwalik foothills),place,3 Haryana: Sarasvatī–Kurukṣetra,30.5,77.3,high,"prāsravaṇ",
+turghna,Turghna,Srughna? (Haryana / Yamuna),place,3 Haryana: Sarasvatī–Kurukṣetra,30.2,77.4,high,"turghn",
+asandivant,Āsandīvant,Kuru royal seat (Haryana),place,3 Haryana: Sarasvatī–Kurukṣetra,29.5,76.6,high,"āsandīvat",
+parinah,Parīṇah,Place in Kurukṣetra,place,3 Haryana: Sarasvatī–Kurukṣetra,29.9,76.9,high,"parīṇah",
+salva,Śālva,Śālvas - NE Rajasthan / Haryana,people,3 Haryana: Sarasvatī–Kurukṣetra,28.0,76.0,high,"śālv|sālv|śālv",
+kampila,Kāmpīla,Pañcāla town (Kampil),place,4 Gaṅgā–Yamunā doab (W. UP),27.6,79.3,high,"kāmpīl",
+kausambi,Kauśāmbī,Kosam near Prayagraj,place,4 Gaṅgā–Yamunā doab (W. UP),25.35,81.4,high,"kauśāmb|kausāmb",
+kalakavana,Kālakavana,'Black forest' - east boundary of Āryāvarta (near Prayagraj?),place,4 Gaṅgā–Yamunā doab (W. UP),25.4,82.2,high,"kālakavan",
+mathura,Mathurā,Mathura,place,4 Gaṅgā–Yamunā doab (W. UP),27.5,77.7,medium,"mathurā|māthur",
+surasena,Śūrasena,Śūrasenas - Mathura region,people,4 Gaṅgā–Yamunā doab (W. UP),27.4,77.6,high,"śūrasen|śaurasen",
+vanga,Vaṅga,Vaṅga (Bengal),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),23.5,90.0,medium,"vaṅg(?:a|ā|e)",
+kalinga,Kaliṅga,Kaliṅga (Odisha),people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),20.3,85.8,high,"kaliṅg|kāliṅg",
+avanti,Avanti,Avanti (Malwa / Ujjain),people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),23.2,75.8,high,"avantay|avantiṣu|āvanty",Bare avanti = 'they protect' is excluded
+surastra,Surāṣṭra,Saurashtra (Gujarat),people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),21.5,70.5,medium,"surāṣṭr|saurāṣṭr",surāṣṭra can also mean 'good kingdom'
+pariyatra,Pāriyātra,Western Vindhyas / Aravalli,mountain,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),24.5,74.5,high,"pāriyātr",South boundary of Āryāvarta (BDS)
+nisadha,Niṣadha,Niṣadhas - Narwar (Madhya Pradesh); Nala Naiṣadha,people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),25.6,78.0,high,"naiṣadh|niṣadh",
+mutiba,Mūtiba,Mūtibas - southern 'outcaste' people (location unknown),people,7 Deccan / South,18.0,79.5,high,"mūtib|mūcīp",Listed with Andhras/Puṇḍras/Śabaras/Pulindas (AB 7.18 = ŚŚS 15)
+cera,Cera,Ceras - Kerala,people,7 Deccan / South,10.5,76.2,high,"cerapād|cerāḥ",Aitareya Āraṇyaka 2.1.1 (text not in this corpus)
+pandya,Pāṇḍya,Pāṇḍyas - Tamil country,people,7 Deccan / South,9.9,78.1,high,"pāṇḍy",
+uttarakuru,Uttara Kuru,'Northern Kurus' beyond the Himalaya (semi-mythical),people,0 Himalaya,36.5,76.0,medium,"uttarakur|uttarāḥ kuravaḥ|uttarā kuravaḥ",
+matsya,Matsya,Matsyas - Jaipur/Alwar (Rajasthan),people,3 Haryana: Sarasvatī–Kurukṣetra,27.5,76.4,medium,"(?:śālva)?matsyeṣu|śālvamatsy|mātsyāḥ",matsya = 'fish'; only list/compound forms matched

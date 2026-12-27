@@ -1,0 +1,29 @@
+﻿variant,rank,layer,units,0 Himalaya,1 Afghanistan / NW frontier,2 Punjab / Indus,3 Haryana: Sarasvatī–Kurukṣetra,4 Gaṅgā–Yamunā doab (W. UP),5 Eastern Gaṅgā (E. UP / Bihar / Bengal),6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),7 Deccan / South,total_mentions
+all places,1,RV-1 Early: family books 2-7,3968,0,10,29,46,3,1,0,0,89
+all places,2,RV-2 Middle: books 8 & 9 and 1.1-50,3423,0,3,30,16,3,0,2,0,54
+all places,3,RV-3 Late: 1.51-191,1407,0,1,30,4,0,0,0,0,35
+all places,4,RV-4 Latest: book 10,1754,1,14,24,14,2,0,0,0,55
+all places,5,AV Śaunaka books 1-18,4167,9,11,11,30,1,3,0,0,65
+all places,5,Mantra period: SV,1873,0,0,2,4,1,0,0,0,7
+all places,6,AV 19-20: later additions,1410,5,0,4,6,3,0,0,0,18
+all places,6,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),496,2,3,2,42,1,1,2,0,53
+all places,7,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),158,0,0,5,20,0,0,0,0,25
+all places,8,Older Brāhmaṇas,5697,0,2,1,23,4,1,1,0,32
+all places,9,Younger Brāhmaṇas,11126,1,1,0,49,8,13,2,0,74
+all places,10,Āraṇyakas & early Upaniṣads,1502,0,2,4,13,7,16,0,2,44
+all places,11,"Sūtras, Gopatha Br. & middle Upaniṣads",20526,6,0,4,104,11,10,0,3,138
+all places,12,Dharmasūtras,5318,1,0,5,2,5,4,14,1,32
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",1,RV-1 Early: family books 2-7,3968,0,10,9,5,2,1,0,0,27
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",2,RV-2 Middle: books 8 & 9 and 1.1-50,3423,0,3,5,5,0,0,2,0,15
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",3,RV-3 Late: 1.51-191,1407,0,1,0,0,0,0,0,0,1
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",4,RV-4 Latest: book 10,1754,1,13,7,2,2,0,0,0,25
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",5,AV Śaunaka books 1-18,4167,9,8,2,1,1,3,0,0,24
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",5,Mantra period: SV,1873,0,0,1,1,0,0,0,0,2
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",6,AV 19-20: later additions,1410,5,0,0,1,0,0,0,0,6
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",6,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),496,2,3,0,3,1,1,0,0,10
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",7,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),158,0,0,0,2,0,0,0,0,2
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",8,Older Brāhmaṇas,5697,0,2,1,11,3,1,0,0,18
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",9,Younger Brāhmaṇas,11126,1,1,0,7,8,13,0,0,30
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",10,Āraṇyakas & early Upaniṣads,1502,0,1,4,6,7,16,0,2,36
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",11,"Sūtras, Gopatha Br. & middle Upaniṣads",20526,6,0,1,11,8,10,0,3,39
+"excluding low-confidence (Sindhu, Sarasvatī, …) and indirect",12,Dharmasūtras,5318,1,0,3,0,5,4,7,1,21

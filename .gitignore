@@ -1,0 +1,10 @@
+# Source texts are downloaded by scripts/download_sources.py, not committed
+# (GRETIL files carry their own terms of use; Natural Earth files are large).
+data/raw/
+data/processed/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

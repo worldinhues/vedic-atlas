@@ -1,0 +1,415 @@
+﻿text_id,book,layer,place,region,mentions
+RV,1,RV-3 Late: 1.51-191,Gandhāri,1 Afghanistan / NW frontier,1
+RV,1,RV-2 Middle: books 8 & 9 and 1.1-50,Samudra,9 Indeterminate,10
+RV,1,RV-3 Late: 1.51-191,Samudra,9 Indeterminate,21
+RV,1,RV-2 Middle: books 8 & 9 and 1.1-50,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+RV,1,RV-3 Late: 1.51-191,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+RV,1,RV-2 Middle: books 8 & 9 and 1.1-50,Sindhu,2 Punjab / Indus,3
+RV,1,RV-3 Late: 1.51-191,Sindhu,2 Punjab / Indus,30
+RV,2,RV-1 Early: family books 2-7,Samudra,9 Indeterminate,2
+RV,2,RV-1 Early: family books 2-7,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,7
+RV,2,RV-1 Early: family books 2-7,Sindhu,2 Punjab / Indus,3
+RV,3,RV-1 Early: family books 2-7,Dṛṣadvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+RV,3,RV-1 Early: family books 2-7,Kīkaṭa,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+RV,3,RV-1 Early: family books 2-7,Samudra,9 Indeterminate,4
+RV,3,RV-1 Early: family books 2-7,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+RV,3,RV-1 Early: family books 2-7,Sindhu,2 Punjab / Indus,4
+RV,3,RV-1 Early: family books 2-7,Vipāś,2 Punjab / Indus,2
+RV,3,RV-1 Early: family books 2-7,Āpayā,3 Haryana: Sarasvatī–Kurukṣetra,1
+RV,3,RV-1 Early: family books 2-7,Śutudrī,2 Punjab / Indus,1
+RV,4,RV-1 Early: family books 2-7,Asiknī,2 Punjab / Indus,1
+RV,4,RV-1 Early: family books 2-7,Paruṣṇī,2 Punjab / Indus,1
+RV,4,RV-1 Early: family books 2-7,Rasā,1 Afghanistan / NW frontier,1
+RV,4,RV-1 Early: family books 2-7,Samudra,9 Indeterminate,7
+RV,4,RV-1 Early: family books 2-7,Sarayu,1 Afghanistan / NW frontier,1
+RV,4,RV-1 Early: family books 2-7,Sindhu,2 Punjab / Indus,6
+RV,4,RV-1 Early: family books 2-7,Sṛñjaya,3 Haryana: Sarasvatī–Kurukṣetra,1
+RV,4,RV-1 Early: family books 2-7,Vipāś,2 Punjab / Indus,1
+RV,5,RV-1 Early: family books 2-7,Anitabhā,1 Afghanistan / NW frontier,1
+RV,5,RV-1 Early: family books 2-7,Kubhā,1 Afghanistan / NW frontier,1
+RV,5,RV-1 Early: family books 2-7,Paruṣṇī,2 Punjab / Indus,1
+RV,5,RV-1 Early: family books 2-7,Rasā,1 Afghanistan / NW frontier,1
+RV,5,RV-1 Early: family books 2-7,Samudra,9 Indeterminate,6
+RV,5,RV-1 Early: family books 2-7,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+RV,5,RV-1 Early: family books 2-7,Sarayu,1 Afghanistan / NW frontier,1
+RV,5,RV-1 Early: family books 2-7,Sindhu,2 Punjab / Indus,4
+RV,5,RV-1 Early: family books 2-7,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+RV,6,RV-1 Early: family books 2-7,Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+RV,6,RV-1 Early: family books 2-7,Hariyūpīyā,1 Afghanistan / NW frontier,1
+RV,6,RV-1 Early: family books 2-7,Samudra,9 Indeterminate,11
+RV,6,RV-1 Early: family books 2-7,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,14
+RV,6,RV-1 Early: family books 2-7,Sṛñjaya,3 Haryana: Sarasvatī–Kurukṣetra,2
+RV,6,RV-1 Early: family books 2-7,Yavyāvatī,1 Afghanistan / NW frontier,1
+RV,7,RV-1 Early: family books 2-7,Bhalāna,1 Afghanistan / NW frontier,1
+RV,7,RV-1 Early: family books 2-7,Pakhta,1 Afghanistan / NW frontier,1
+RV,7,RV-1 Early: family books 2-7,Paruṣṇī,2 Punjab / Indus,2
+RV,7,RV-1 Early: family books 2-7,Samudra,9 Indeterminate,12
+RV,7,RV-1 Early: family books 2-7,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,13
+RV,7,RV-1 Early: family books 2-7,Sindhu,2 Punjab / Indus,3
+RV,7,RV-1 Early: family books 2-7,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Asiknī,2 Punjab / Indus,1
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),3
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Cedi,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),2
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Pakhta,1 Afghanistan / NW frontier,2
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Paruṣṇī,2 Punjab / Indus,2
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Samudra,9 Indeterminate,25
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Sindhu,2 Punjab / Indus,7
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Suvāstu,1 Afghanistan / NW frontier,1
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Suṣomā,2 Punjab / Indus,1
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Ārjīkīyā,2 Punjab / Indus,1
+RV,8,RV-2 Middle: books 8 & 9 and 1.1-50,Śaryaṇāvant,3 Haryana: Sarasvatī–Kurukṣetra,3
+RV,9,RV-2 Middle: books 8 & 9 and 1.1-50,Samudra,9 Indeterminate,35
+RV,9,RV-2 Middle: books 8 & 9 and 1.1-50,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+RV,9,RV-2 Middle: books 8 & 9 and 1.1-50,Sindhu,2 Punjab / Indus,15
+RV,9,RV-2 Middle: books 8 & 9 and 1.1-50,Śaryaṇāvant,3 Haryana: Sarasvatī–Kurukṣetra,2
+RV,10,RV-4 Latest: book 10,Asiknī,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+RV,10,RV-4 Latest: book 10,Gomatī,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Himavant,0 Himalaya,1
+RV,10,RV-4 Latest: book 10,Krumu,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Kubhā,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,2
+RV,10,RV-4 Latest: book 10,Marudvṛdhā,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Mehatnu,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Mūjavant,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Pakhta,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Paruṣṇī,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Rasā,1 Afghanistan / NW frontier,4
+RV,10,RV-4 Latest: book 10,Samudra,9 Indeterminate,25
+RV,10,RV-4 Latest: book 10,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,12
+RV,10,RV-4 Latest: book 10,Sarayu,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Sindhu,2 Punjab / Indus,17
+RV,10,RV-4 Latest: book 10,Susartu,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Suṣomā,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Tṛṣṭāmā,1 Afghanistan / NW frontier,1
+RV,10,RV-4 Latest: book 10,Uśīnara,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Vitastā,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+RV,10,RV-4 Latest: book 10,Śutudrī,2 Punjab / Indus,1
+RV,10,RV-4 Latest: book 10,Śvetyā,1 Afghanistan / NW frontier,1
+SV,P,Mantra period: SV,Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),1
+SV,P,Mantra period: SV,Paruṣṇī,2 Punjab / Indus,1
+SV,P,Mantra period: SV,Samudra,9 Indeterminate,6
+SV,P,Mantra period: SV,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SV,P,Mantra period: SV,Sindhu,2 Punjab / Indus,1
+SV,U,Mantra period: SV,Samudra,9 Indeterminate,19
+SV,U,Mantra period: SV,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SV,U,Mantra period: SV,Śaryaṇāvant,3 Haryana: Sarasvatī–Kurukṣetra,1
+MS,1,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Mūjavant,1 Afghanistan / NW frontier,2
+MS,1,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Samudra,9 Indeterminate,8
+MS,1,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,8
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Kurukṣetra,3 Haryana: Sarasvatī–Kurukṣetra,1
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Niṣāda,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),2
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Rasā,1 Afghanistan / NW frontier,1
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Samudra,9 Indeterminate,17
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,11
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Sindhu,2 Punjab / Indus,1
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Sṛñjaya,3 Haryana: Sarasvatī–Kurukṣetra,1
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+MS,2,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Śaryaṇāvant,3 Haryana: Sarasvatī–Kurukṣetra,1
+MS,3,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Himavant,0 Himalaya,1
+MS,3,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Samudra,9 Indeterminate,11
+MS,3,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,20
+MS,3,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Sindhu,2 Punjab / Indus,1
+MS,3,YV Maitrāyaṇī Saṃhitā 1-3 (mantra + prose),Trikakud,0 Himalaya,1
+MS,4,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+MS,4,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),Kurukṣetra,3 Haryana: Sarasvatī–Kurukṣetra,1
+MS,4,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),Samudra,9 Indeterminate,16
+MS,4,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,18
+MS,4,YV Maitrāyaṇī Saṃhitā 4 (khila / supplement),Sindhu,2 Punjab / Indus,5
+AV,1,AV Śaunaka books 1-18,Samudra,9 Indeterminate,3
+AV,2,AV Śaunaka books 1-18,Samudra,9 Indeterminate,3
+AV,3,AV Śaunaka books 1-18,Samudra,9 Indeterminate,3
+AV,3,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+AV,4,AV Śaunaka books 1-18,Himavant,0 Himalaya,2
+AV,4,AV Śaunaka books 1-18,Rasā,1 Afghanistan / NW frontier,1
+AV,4,AV Śaunaka books 1-18,Samudra,9 Indeterminate,11
+AV,4,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+AV,4,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,2
+AV,4,AV Śaunaka books 1-18,Trikakud,0 Himalaya,2
+AV,4,AV Śaunaka books 1-18,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+AV,5,AV Śaunaka books 1-18,Aṅga,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+AV,5,AV Śaunaka books 1-18,Balhika,1 Afghanistan / NW frontier,3
+AV,5,AV Śaunaka books 1-18,Gandhāri,1 Afghanistan / NW frontier,1
+AV,5,AV Śaunaka books 1-18,Himavant,0 Himalaya,2
+AV,5,AV Śaunaka books 1-18,Magadha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+AV,5,AV Śaunaka books 1-18,Mahāvṛṣa,1 Afghanistan / NW frontier,3
+AV,5,AV Śaunaka books 1-18,Mūjavant,1 Afghanistan / NW frontier,3
+AV,5,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,8
+AV,5,AV Śaunaka books 1-18,Sṛñjaya,3 Haryana: Sarasvatī–Kurukṣetra,1
+AV,6,AV Śaunaka books 1-18,Himavant,0 Himalaya,2
+AV,6,AV Śaunaka books 1-18,Paruṣṇī,2 Punjab / Indus,1
+AV,6,AV Śaunaka books 1-18,Samudra,9 Indeterminate,8
+AV,6,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,5
+AV,6,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,2
+AV,7,AV Śaunaka books 1-18,Samudra,9 Indeterminate,2
+AV,7,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,5
+AV,8,AV Śaunaka books 1-18,Samudra,9 Indeterminate,1
+AV,9,AV Śaunaka books 1-18,Samudra,9 Indeterminate,5
+AV,9,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,1
+AV,10,AV Śaunaka books 1-18,Samudra,9 Indeterminate,6
+AV,10,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,1
+AV,11,AV Śaunaka books 1-18,Samudra,9 Indeterminate,3
+AV,12,AV Śaunaka books 1-18,Asiknī,2 Punjab / Indus,1
+AV,12,AV Śaunaka books 1-18,Himavant,0 Himalaya,1
+AV,12,AV Śaunaka books 1-18,Samudra,9 Indeterminate,1
+AV,12,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,1
+AV,13,AV Śaunaka books 1-18,Samudra,9 Indeterminate,11
+AV,14,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+AV,14,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,1
+AV,15,AV Śaunaka books 1-18,Magadha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+AV,15,AV Śaunaka books 1-18,Samudra,9 Indeterminate,1
+AV,16,AV Śaunaka books 1-18,Samudra,9 Indeterminate,2
+AV,16,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+AV,18,AV Śaunaka books 1-18,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,6
+AV,18,AV Śaunaka books 1-18,Sindhu,2 Punjab / Indus,1
+AV,19,AV 19-20: later additions,Himavant,0 Himalaya,3
+AV,19,AV 19-20: later additions,Nāvaprabhraṃśana,0 Himalaya,1
+AV,19,AV 19-20: later additions,Samudra,9 Indeterminate,6
+AV,19,AV 19-20: later additions,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+AV,19,AV 19-20: later additions,Sindhu,2 Punjab / Indus,1
+AV,19,AV 19-20: later additions,Trikakud,0 Himalaya,1
+AV,20,AV 19-20: later additions,Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),3
+AV,20,AV 19-20: later additions,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+AV,20,AV 19-20: later additions,Samudra,9 Indeterminate,10
+AV,20,AV 19-20: later additions,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+AV,20,AV 19-20: later additions,Sindhu,2 Punjab / Indus,3
+PB,1,Older Brāhmaṇas,Samudra,9 Indeterminate,2
+PB,1,Older Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+PB,5,Older Brāhmaṇas,Samudra,9 Indeterminate,2
+PB,6,Older Brāhmaṇas,Samudra,9 Indeterminate,2
+PB,6,Older Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+PB,7,Older Brāhmaṇas,Samudra,9 Indeterminate,1
+PB,8,Older Brāhmaṇas,Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),1
+PB,9,Older Brāhmaṇas,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+PB,14,Older Brāhmaṇas,Samudra,9 Indeterminate,2
+PB,15,Older Brāhmaṇas,Samudra,9 Indeterminate,1
+PB,16,Older Brāhmaṇas,Niṣāda,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+PB,16,Older Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+PB,20,Older Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+PB,21,Older Brāhmaṇas,Samudra,9 Indeterminate,1
+PB,25,Older Brāhmaṇas,Dṛṣadvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+PB,25,Older Brāhmaṇas,Kurukṣetra,3 Haryana: Sarasvatī–Kurukṣetra,1
+PB,25,Older Brāhmaṇas,Parīṇah,3 Haryana: Sarasvatī–Kurukṣetra,1
+PB,25,Older Brāhmaṇas,Plakṣa Prāsravaṇa,3 Haryana: Sarasvatī–Kurukṣetra,3
+PB,25,Older Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+PB,25,Older Brāhmaṇas,Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+PB,25,Older Brāhmaṇas,Vinaśana,3 Haryana: Sarasvatī–Kurukṣetra,2
+PB,25,Older Brāhmaṇas,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),2
+PB,25,Older Brāhmaṇas,Yavyāvatī,1 Afghanistan / NW frontier,1
+SB,1,Younger Brāhmaṇas,Kosala,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SB,1,Younger Brāhmaṇas,Sadānīrā,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SB,1,Younger Brāhmaṇas,Samudra,9 Indeterminate,4
+SB,1,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SB,1,Younger Brāhmaṇas,Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),5
+SB,2,Younger Brāhmaṇas,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,2,Younger Brāhmaṇas,Mūjavant,1 Afghanistan / NW frontier,1
+SB,2,Younger Brāhmaṇas,Samudra,9 Indeterminate,1
+SB,2,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SB,2,Younger Brāhmaṇas,Sṛñjaya,3 Haryana: Sarasvatī–Kurukṣetra,2
+SB,3,Younger Brāhmaṇas,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,3,Younger Brāhmaṇas,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),1
+SB,3,Younger Brāhmaṇas,Samudra,9 Indeterminate,2
+SB,3,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+SB,3,Younger Brāhmaṇas,Trikakud,0 Himalaya,1
+SB,4,Younger Brāhmaṇas,Kurukṣetra,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,4,Younger Brāhmaṇas,Samudra,9 Indeterminate,2
+SB,4,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+SB,5,Younger Brāhmaṇas,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,5,Younger Brāhmaṇas,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),1
+SB,5,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,13
+SB,6,Older Brāhmaṇas,Samudra,9 Indeterminate,4
+SB,7,Older Brāhmaṇas,Samudra,9 Indeterminate,9
+SB,8,Older Brāhmaṇas,Gandhāri,1 Afghanistan / NW frontier,1
+SB,8,Older Brāhmaṇas,Samudra,9 Indeterminate,3
+SB,9,Older Brāhmaṇas,Samudra,9 Indeterminate,7
+SB,9,Older Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,10,Older Brāhmaṇas,Kekaya,2 Punjab / Indus,1
+SB,10,Older Brāhmaṇas,Samudra,9 Indeterminate,1
+SB,11,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,6
+SB,11,Younger Brāhmaṇas,Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),4
+SB,13,Younger Brāhmaṇas,Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+SB,13,Younger Brāhmaṇas,Kosala,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SB,13,Younger Brāhmaṇas,Kāśi,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SB,13,Younger Brāhmaṇas,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),4
+SB,13,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,13,Younger Brāhmaṇas,Āsandīvant,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,14,Āraṇyakas & early Upaniṣads,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,3
+SB,14,Āraṇyakas & early Upaniṣads,Kurukṣetra,3 Haryana: Sarasvatī–Kurukṣetra,1
+SB,14,Āraṇyakas & early Upaniṣads,Kāśi,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SB,14,Āraṇyakas & early Upaniṣads,Madra,2 Punjab / Indus,2
+SB,14,Āraṇyakas & early Upaniṣads,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),3
+SB,14,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,3
+SB,14,Āraṇyakas & early Upaniṣads,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,5
+SB,14,Āraṇyakas & early Upaniṣads,Vidarbha,7 Deccan / South,2
+SB,14,Āraṇyakas & early Upaniṣads,Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),11
+KB,2,Younger Brāhmaṇas,Samudra,9 Indeterminate,2
+KB,3,Younger Brāhmaṇas,Samudra,9 Indeterminate,1
+KB,5,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+KB,10,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+KB,12,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+KB,14,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+KB,25,Younger Brāhmaṇas,Niṣāda,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),2
+KB,25,Younger Brāhmaṇas,Samudra,9 Indeterminate,2
+KB,25,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+KB,26,Younger Brāhmaṇas,Naimiṣa,4 Gaṅgā–Yamunā doab (W. UP),1
+KB,26,Younger Brāhmaṇas,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SA,1,Āraṇyakas & early Upaniṣads,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SA,3,Āraṇyakas & early Upaniṣads,Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+SA,6,Āraṇyakas & early Upaniṣads,Kosala,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SA,6,Āraṇyakas & early Upaniṣads,Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+SA,6,Āraṇyakas & early Upaniṣads,Kāśi,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SA,6,Āraṇyakas & early Upaniṣads,Matsya,3 Haryana: Sarasvatī–Kurukṣetra,1
+SA,6,Āraṇyakas & early Upaniṣads,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),1
+SA,6,Āraṇyakas & early Upaniṣads,Uśīnara,2 Punjab / Indus,1
+SA,6,Āraṇyakas & early Upaniṣads,Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SA,7,Āraṇyakas & early Upaniṣads,Magadha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SA,7,Āraṇyakas & early Upaniṣads,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),1
+SA,7,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,1
+SA,7,Āraṇyakas & early Upaniṣads,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SA,10,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,1
+ChU,2,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,2
+ChU,3,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,1
+ChU,4,Āraṇyakas & early Upaniṣads,Mahāvṛṣa,1 Afghanistan / NW frontier,1
+ChU,4,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,1
+ChU,5,Āraṇyakas & early Upaniṣads,Kekaya,2 Punjab / Indus,1
+ChU,5,Āraṇyakas & early Upaniṣads,Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),1
+ChU,6,Āraṇyakas & early Upaniṣads,Gandhāri,1 Afghanistan / NW frontier,1
+ChU,6,Āraṇyakas & early Upaniṣads,Samudra,9 Indeterminate,1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Aṅga,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Kauśāmbī,4 Gaṅgā–Yamunā doab (W. UP),1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Kosala,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Kāśi,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Matsya,3 Haryana: Sarasvatī–Kurukṣetra,1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),2
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,12
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Uśīnara,2 Punjab / Indus,1
+GB,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Śālva,3 Haryana: Sarasvatī–Kurukṣetra,1
+GB,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),1
+GB,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+GB,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,5
+SvU,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+AsvSS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+AsvSS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+AsvSS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,7
+AsvSS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+AsvSS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+AsvSS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Sindhu,2 Punjab / Indus,1
+AsvSS,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,3
+AsvSS,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+AsvSS,5,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+AsvSS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+AsvSS,8,"Sūtras, Gopatha Br. & middle Upaniṣads",Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),1
+AsvSS,8,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+AsvSS,8,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+AsvSS,8,"Sūtras, Gopatha Br. & middle Upaniṣads",Sindhu,2 Punjab / Indus,1
+AsvSS,10,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+AsvSS,12,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,35
+AsvSS,12,"Sūtras, Gopatha Br. & middle Upaniṣads",Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+SSS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SSS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SSS,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+SSS,5,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SSS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SSS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+SSS,7,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,8,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SSS,9,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,10,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+SSS,11,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SSS,12,"Sūtras, Gopatha Br. & middle Upaniṣads",Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,12,"Sūtras, Gopatha Br. & middle Upaniṣads",Pañcāla,4 Gaṅgā–Yamunā doab (W. UP),1
+SSS,13,"Sūtras, Gopatha Br. & middle Upaniṣads",Dṛṣadvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SSS,13,"Sūtras, Gopatha Br. & middle Upaniṣads",Parīṇah,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,13,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+SSS,13,"Sūtras, Gopatha Br. & middle Upaniṣads",Vinaśana,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,13,"Sūtras, Gopatha Br. & middle Upaniṣads",Yamunā,4 Gaṅgā–Yamunā doab (W. UP),2
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Andhra,7 Deccan / South,1
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Kuru,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Mūtiba,7 Deccan / South,1
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Puṇḍra,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,3
+SSS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Śabara,7 Deccan / South,1
+SSS,16,"Sūtras, Gopatha Br. & middle Upaniṣads",Kosala,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),2
+SSS,16,"Sūtras, Gopatha Br. & middle Upaniṣads",Kāśi,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+SSS,16,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+SSS,16,"Sūtras, Gopatha Br. & middle Upaniṣads",Sṛñjaya,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,16,"Sūtras, Gopatha Br. & middle Upaniṣads",Videha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),2
+SSS,16,"Sūtras, Gopatha Br. & middle Upaniṣads",Āsandīvant,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,17,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SSS,18,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+VaitS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+VaitS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,2
+VaitS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+VaitS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+VaitS,5,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+VaitS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Aṃśumatī,4 Gaṅgā–Yamunā doab (W. UP),1
+VaitS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+VaitS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+AsvGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+AsvGS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+AsvGS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Himavant,0 Himalaya,1
+SGS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+SGS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+SGS,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,4
+SGS,6,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+JGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+JGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+JGS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+KausS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Himavant,0 Himalaya,1
+KausS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+KausS,3,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+KausS,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Himavant,0 Himalaya,1
+KausS,5,"Sūtras, Gopatha Br. & middle Upaniṣads",Himavant,0 Himalaya,1
+KausS,5,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+KausS,9,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+KausS,10,"Sūtras, Gopatha Br. & middle Upaniṣads",Sindhu,2 Punjab / Indus,1
+KausS,11,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+KausS,13,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+MGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+MGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,4
+MGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Trikakud,0 Himalaya,1
+MGS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Himavant,0 Himalaya,1
+MGS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,2
+MGS,2,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+VGS,1,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+VGS,4,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+VGS,8,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+VGS,10,"Sūtras, Gopatha Br. & middle Upaniṣads",Magadha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+VGS,14,"Sūtras, Gopatha Br. & middle Upaniṣads",Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+VGS,15,"Sūtras, Gopatha Br. & middle Upaniṣads",Samudra,9 Indeterminate,1
+BDS,1,Dharmasūtras,Avanti,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+BDS,1,Dharmasūtras,Aṅga,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+BDS,1,Dharmasūtras,Dakṣiṇāpatha,7 Deccan / South,1
+BDS,1,Dharmasūtras,Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+BDS,1,Dharmasūtras,Kaliṅga,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),2
+BDS,1,Dharmasūtras,Magadha,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+BDS,1,Dharmasūtras,Niṣāda,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),4
+BDS,1,Dharmasūtras,Puṇḍra,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+BDS,1,Dharmasūtras,Pāriyātra,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+BDS,1,Dharmasūtras,Samudra,9 Indeterminate,2
+BDS,1,Dharmasūtras,Sauvīra,2 Punjab / Indus,2
+BDS,1,Dharmasūtras,Sindhu,2 Punjab / Indus,1
+BDS,1,Dharmasūtras,Surāṣṭra,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+BDS,1,Dharmasūtras,Vaṅga,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),1
+BDS,1,Dharmasūtras,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+BDS,1,Dharmasūtras,Āraṭṭa,2 Punjab / Indus,1
+BDS,2,Dharmasūtras,Niṣāda,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),2
+BDS,2,Dharmasūtras,Samudra,9 Indeterminate,1
+BDS,2,Dharmasūtras,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1
+VDS,1,Dharmasūtras,Gaṅgā,4 Gaṅgā–Yamunā doab (W. UP),1
+VDS,1,Dharmasūtras,Himavant,0 Himalaya,1
+VDS,1,Dharmasūtras,Kālakavana,4 Gaṅgā–Yamunā doab (W. UP),1
+VDS,1,Dharmasūtras,Pāriyātra,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+VDS,1,Dharmasūtras,Sindhu,2 Punjab / Indus,1
+VDS,1,Dharmasūtras,Vindhya,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+VDS,1,Dharmasūtras,Yamunā,4 Gaṅgā–Yamunā doab (W. UP),1
+VDS,8,Dharmasūtras,Samudra,9 Indeterminate,1
+VDS,18,Dharmasūtras,Niṣāda,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),1
+VDS,23,Dharmasūtras,Samudra,9 Indeterminate,1
+VDS,29,Dharmasūtras,Sarasvatī,3 Haryana: Sarasvatī–Kurukṣetra,1

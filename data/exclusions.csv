@@ -1,0 +1,21 @@
+place_id,ref,action,reason
+asikni,RV 7.5.3,exclude,asiknīr = 'black (peoples)'
+asikni,RV 9.73.5,exclude,tvacam asiknīm = 'black skin'
+asikni,AVŚ 1.23.3,exclude,asiknī = 'black' (herb)
+asikni,AVŚ 5.13.8,exclude,dāsī asiknyā = 'black slave-girl'
+asikni,AVŚ 8.7.1,exclude,asiknīḥ = 'black' (herbs)
+amsumati,AVŚ 8.7.4,exclude,aṃśumatīḥ = 'having shoots' (herbs)
+pakhta,RV 6.20.13,exclude,pakthī = epithet / cook - not the tribe
+kampila,KausS *,exclude,kāmpīla = a tree/plant in the Kauśika Sūtra
+kasi,KausS *,exclude,kāśīn = 'handfuls' (kāśi = fist)
+trikakud,PB *,exclude,traikakubha = name of a sāman (chant)
+parinah,RV 1.33.8,exclude,parīṇah = 'enclosure'
+parinah,AVŚ 19.48.1,exclude,parīṇah = 'enclosure'
+parinah,MS 4.1.5,exclude,parīṇah = 'enclosure'
+parinah,SB 2.3.1.39,exclude,parīṇah = 'enclosure'
+surastra,MS 2.4.7,exclude,surāṣṭrāḥ = 'bringing a good realm' (adjective)
+magadha,BDS 1.8.16.8,exclude,māgadha = mixed-caste name
+magadha,BDS 1.9.17.1,exclude,māgadha = mixed-caste name
+magadha,BDS 1.9.17.7,exclude,māgadha = mixed-caste name
+*,JGS 2.9,exclude,"Late astrological insertion (planets incl. Rāhu and Ketu, each assigned a region); not Vedic-period geography"
+ganga,RV 6.45.31,indirect,"Adjective gāṅgya ('of the Gaṅgā'), not the name; the name itself first appears in RV 10.75.5"

@@ -1,0 +1,91 @@
+﻿place,modern,type,region,confidence,RV,SV,MS,AV,PB,SB,KB,SA,ChU,GB,KaU,SvU,AsvSS,SSS,VaitS,AsvGS,SGS,JGS,KausS,MGS,VGS,ApDS,GDS,BDS,VDS,total,example_refs
+Himavant,Himalaya,mountain,0 Himalaya,high,1,0,1,10,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3,1,0,0,0,0,1,18,"RV 10.121.4 | MS 3.14.11 | AVŚ 4.2.5, AVŚ 4.9.9, AVŚ 5.4.2, AVŚ 5.4.8, AVŚ 6.24.1 | SGS 1.9.7 | KausS 1.9.1, KausS 4.6.13, KausS 5.5.14 | MGS 2.14.29 | VDS 1.8"
+Trikakud,A Himalayan peak (Trikuta?),mountain,0 Himalaya,high,0,0,1,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,6,"MS 3.6.3 | AVŚ 4.9.9, AVŚ 4.9.10, AVŚ 19.44.6 | SB 3.1.3.12 | MGS 1.11.8"
+Nāvaprabhraṃśana,Himalayan peak ('where the ship slid down'),mountain,0 Himalaya,high,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,AVŚ 19.39.8
+Uttara Kuru,'Northern Kurus' beyond the Himalaya (semi-mythical),people,0 Himalaya,medium,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Rasā,Afghan river (Ranhā?) / mythic boundary river,river,1 Afghanistan / NW frontier,medium,6,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,"RV 4.43.6, RV 5.53.9, RV 10.75.6, RV 10.108.1, RV 10.108.2 | MS 2.13.23 | AVŚ 4.2.5"
+Mūjavant,Mountain/people of the Hindukush–Pamir,mountain,1 Afghanistan / NW frontier,high,1,0,2,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,"RV 10.34.1 | MS 1.10.4, MS 1.10.20 | AVŚ 5.22.5, AVŚ 5.22.7, AVŚ 5.22.8 | SB 2.6.2.17"
+Pakhta,Pakhtas (people) - NW frontier (cf. Pashtun?),people,1 Afghanistan / NW frontier,medium,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,"RV 7.18.7, RV 8.22.10, RV 8.49.10, RV 10.61.1"
+Gandhāri,Gandhāra (Peshawar valley),people,1 Afghanistan / NW frontier,high,1,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,RV 1.126.7 | AVŚ 5.22.14 | SB 8.1.4.10 | ChU 6.14.2
+Mahāvṛṣa,Mahāvṛṣas (people) - NW,people,1 Afghanistan / NW frontier,low,0,0,0,3,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,"AVŚ 5.22.4, AVŚ 5.22.5, AVŚ 5.22.8 | ChU 4.2.5"
+Sarayu,Harirud (Afghanistan) or Ghaghara (UP) - disputed,river,1 Afghanistan / NW frontier,medium,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,"RV 4.30.18, RV 5.53.9, RV 10.64.9"
+Balhika,Bactria (N. Afghanistan),people,1 Afghanistan / NW frontier,high,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,"AVŚ 5.22.5, AVŚ 5.22.7, AVŚ 5.22.9"
+Kubhā,Kabul river,river,1 Afghanistan / NW frontier,high,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,"RV 5.53.9, RV 10.75.6"
+Yavyāvatī,Zhob river? - uncertain,river,1 Afghanistan / NW frontier,medium,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,RV 6.27.6 | PB 25.7.3
+Bhalāna,Bhalānas (people) - Bolan pass?,people,1 Afghanistan / NW frontier,medium,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 7.18.7
+Krumu,Kurram river,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.6
+Gomatī,Gomal river,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.6
+Mehatnu,Afghan tributary of the Kabul? - uncertain,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.6
+Suvāstu,Swat river,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 8.19.37
+Tṛṣṭāmā,Afghan river - uncertain,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.6
+Susartu,Afghan river - uncertain,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.6
+Śvetyā,Afghan river - uncertain,river,1 Afghanistan / NW frontier,low,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.6
+Anitabhā,Afghan river - uncertain,river,1 Afghanistan / NW frontier,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 5.53.9
+Hariyūpīyā,Uncertain (Zhob or Iryab?),place,1 Afghanistan / NW frontier,medium,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 6.27.5
+Kamboja,Kambojas - NE Afghanistan,people,1 Afghanistan / NW frontier,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Sindhu,Indus river,river,2 Punjab / Indus,low,92,1,7,13,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0,0,0,0,1,1,118,"RV 1.11.6, RV 1.27.6, RV 1.44.12, RV 1.65.6, RV 1.66.10 | SV 590 | MS 2.13.7, MS 3.12.12, MS 4.9.8, MS 4.10.1, MS 4.12.4 | AVŚ 4.13.2, AVŚ 4.33.8, AVŚ 6.1.2, AVŚ 6.24.1, AVŚ 9.10.3 | AsvSS 3.7.15, AsvSS 8.1.19 | KausS 10.1.27 | BDS 1.1.2.12 | VDS 1.15"
+Paruṣṇī,Ravi,river,2 Punjab / Indus,high,7,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,"RV 4.22.2, RV 5.52.9, RV 7.18.8, RV 7.18.9, RV 8.74.15 | SV 595 | AVŚ 6.12.3"
+Asiknī,Chenab,river,2 Punjab / Indus,medium,3,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,"RV 4.17.15, RV 8.20.25, RV 10.75.5 | AVŚ 12.2.20"
+Vipāś,Beas,river,2 Punjab / Indus,high,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,"RV 3.33.1, RV 3.33.3, RV 4.30.11"
+Uśīnara,Uśīnaras (people) - Punjab,people,2 Punjab / Indus,high,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,RV 10.59.10 | SA 6.1 | GB 1.2.10
+Śutudrī,Sutlej,river,2 Punjab / Indus,high,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,"RV 3.33.1, RV 10.75.5"
+Suṣomā,Soan river,river,2 Punjab / Indus,medium,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,"RV 8.7.29, RV 10.75.5"
+Kekaya,Kekayas - Jhelum-Chenab doab,people,2 Punjab / Indus,high,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,SB 10.6.1.2 | ChU 5.11.4
+Madra,Madras - Sialkot region (Uttara-Madra beyond the Himalaya),people,2 Punjab / Indus,medium,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,"SB 14.6.3.1, SB 14.6.7.1"
+Sauvīra,Sauvīras - lower Indus (Sindh),people,2 Punjab / Indus,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,"BDS 1.1.2.13, BDS 1.1.2.14"
+Vitastā,Jhelum,river,2 Punjab / Indus,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.5
+Marudvṛdhā,Maruwardwan? (Kashmir) - uncertain,river,2 Punjab / Indus,medium,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 10.75.5
+Ārjīkīyā,Haro or Poonch? - uncertain,river,2 Punjab / Indus,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 8.64.11
+Āraṭṭa,Āraṭṭas - Punjab,people,2 Punjab / Indus,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,BDS 1.1.2.14
+Sarasvatī,Sarasvatī (Ghaggar–Hakra?) / goddess,river,3 Haryana: Sarasvatī–Kurukṣetra,low,68,3,57,34,11,38,10,2,0,5,0,0,50,18,5,1,1,4,2,5,2,0,0,1,1,318,"RV 1.3.10, RV 1.3.11, RV 1.3.12, RV 1.13.9, RV 1.89.3 | SV 189, SV 1299, SV 1461 | MS 1.2.2, MS 1.3.1, MS 1.4.3, MS 1.4.8, MS 1.4.15 | AVŚ 3.20.7, AVŚ 4.4.6, AVŚ 5.7.4, AVŚ 5.7.5, AVŚ 5.10.8 | PB 1.3.2, PB 6.7.7, PB 6.7.8, PB 16.5.4, PB 16.5.5 | SB 1.4.1.14, SB 1.6.2.4, SB 2.5.1.11, SB 2.5.4.6, SB 3.1.4.9 | KB 5.2.7, KB 5.2.8, KB 10.10.15, KB 12.3.6, KB 12.3.11 | SA 1.2, SA 7.1 | GB 2.1.12, GB 2.1.20, GB 2.2.17, GB 2.5.6, GB 2.5.13 | AsvSS 2.8.2, AsvSS 2.8.3, AsvSS 2.11.2, AsvSS 2.11.3, AsvSS 2.11.4 | SSS 2.4.2, SSS 2.4.4, SSS 3.7.4, SSS 3.9.2, SSS 6.3.8 | VaitS 2.4.2, VaitS 2.4.13, VaitS 3.8.5, VaitS 5.3.12, VaitS 6.4.9 | AsvGS 1.15 | SGS 2.13.6 | JGS 1.4, JGS 1.19, JGS 1.22, JGS 1.24 | KausS 5.9.16, KausS 11.2.39 | MGS 1.4.2, MGS 1.10.15, MGS 1.11.18, MGS 1.22.5, MGS 2.18.2 | VGS 8.2, VGS 14.12 | BDS 2.5.9.10 | VDS 29.19"
+Kuru,Kurus (people/realm) - Haryana & W. UP,people,3 Haryana: Sarasvatī–Kurukṣetra,high,2,0,1,1,0,6,0,1,0,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,14,"RV 10.32.9, RV 10.33.4 | MS 4.2.6 | AVŚ 20.127.8 | SB 2.4.4.5, SB 3.2.3.15, SB 5.5.2.5, SB 14.6.1.1, SB 14.6.9.20 | SA 6.1 | GB 1.2.10 | SSS 12.17.1, SSS 15.16.11"
+Sṛñjaya,Sṛñjayas (people) - Haryana/Punjab,people,3 Haryana: Sarasvatī–Kurukṣetra,medium,3,0,1,1,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,8,"RV 4.15.4, RV 6.27.7, RV 6.47.25 | MS 2.4.5 | AVŚ 5.19.1 | SB 2.4.4.4, SB 2.4.4.5 | SSS 16.11.11"
+Dṛṣadvatī,Chautang? (Haryana),river,3 Haryana: Sarasvatī–Kurukṣetra,high,1,0,0,0,4,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,7,"RV 3.23.4 | PB 25.10.15, PB 25.10.16, PB 25.13.3, PB 25.14.1 | SSS 13.29.14, SSS 13.29.29"
+Śaryaṇāvant,Lake/region near Kurukṣetra,place,3 Haryana: Sarasvatī–Kurukṣetra,high,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,"RV 8.6.39, RV 8.7.29, RV 8.64.11, RV 9.65.22, RV 9.113.1 | SV 1163 | MS 2.13.6"
+Kurukṣetra,Kurukshetra,place,3 Haryana: Sarasvatī–Kurukṣetra,high,0,0,2,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,"MS 2.1.4, MS 4.5.9 | PB 25.13.4 | SB 4.1.5.13, SB 14.1.1.2"
+Vinaśana,Where the Sarasvatī disappears in the desert,place,3 Haryana: Sarasvatī–Kurukṣetra,medium,0,0,0,0,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,3,"PB 25.10.2, PB 25.10.17 | SSS 13.29.1"
+Plakṣa Prāsravaṇa,Source of the Sarasvatī (Siwalik foothills),place,3 Haryana: Sarasvatī–Kurukṣetra,high,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,"PB 25.10.17, PB 25.10.22, PB 25.10.23"
+Āsandīvant,Kuru royal seat (Haryana),place,3 Haryana: Sarasvatī–Kurukṣetra,high,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,SB 13.5.4.2 | SSS 16.9.1
+Parīṇah,Place in Kurukṣetra,place,3 Haryana: Sarasvatī–Kurukṣetra,high,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,PB 25.13.2 | SSS 13.29.29
+Matsya,Matsyas - Jaipur/Alwar (Rajasthan),people,3 Haryana: Sarasvatī–Kurukṣetra,medium,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,SA 6.1 | GB 1.2.10
+Āpayā,Small river near Kurukṣetra,river,3 Haryana: Sarasvatī–Kurukṣetra,high,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 3.23.4
+Śālva,Śālvas - NE Rajasthan / Haryana,people,3 Haryana: Sarasvatī–Kurukṣetra,high,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,GB 1.2.10
+Turghna,Srughna? (Haryana / Yamuna),place,3 Haryana: Sarasvatī–Kurukṣetra,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Pañcāla,Pañcālas (people) - central Doab,people,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,9,0,2,1,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,15,"SB 3.2.3.15, SB 5.5.2.5, SB 13.5.4.7, SB 13.5.4.8, SB 13.5.4.16 | SA 6.1, SA 7.19 | ChU 5.3.1 | GB 1.1.27, GB 1.2.10 | SSS 12.13.6"
+Yamunā,Yamuna,river,4 Gaṅgā–Yamunā doab (W. UP),high,3,0,0,1,3,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0,1,1,12,"RV 5.52.17, RV 7.18.19, RV 10.75.5 | AVŚ 4.9.10 | PB 9.4.11, PB 25.11.1, PB 25.14.1 | AsvSS 12.6.28 | SSS 13.29.21, SSS 13.29.30 | BDS 1.1.2.10 | VDS 1.12"
+Aṃśumatī,Yamuna? (RV 8.96) - uncertain,river,4 Gaṅgā–Yamunā doab (W. UP),low,3,1,0,3,1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,11,"RV 8.96.13, RV 8.96.14, RV 8.96.15 | SV 323 | AVŚ 20.137.7, AVŚ 20.137.8, AVŚ 20.137.9 | PB 8.4.2 | GB 2.6.16 | AsvSS 8.3.33 | VaitS 6.2.33"
+Gaṅgā,Ganges,river,4 Gaṅgā–Yamunā doab (W. UP),high,2,0,1,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,8,"RV 6.45.31, RV 10.75.5 | MS 2.9.1 | SB 13.5.4.11 | SA 3.1 | VaitS 6.4.9 | BDS 1.1.2.10 | VDS 1.12"
+Naimiṣa,Naimisharanya (Sitapur),place,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,KB 26.2.5
+Kauśāmbī,Kosam near Prayagraj,place,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,GB 1.4.24
+Kālakavana,'Black forest' - east boundary of Āryāvarta (near Prayagraj?),place,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,VDS 1.8
+Khāṇḍava,Khandava forest (Delhi area),place,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Kāmpīla,Pañcāla town (Kampil),place,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Mathurā,Mathura,place,4 Gaṅgā–Yamunā doab (W. UP),medium,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Śūrasena,Śūrasenas - Mathura region,people,4 Gaṅgā–Yamunā doab (W. UP),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Videha,Videha (N. Bihar / Mithila),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),high,0,0,1,0,1,20,0,1,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,25,"MS 2.5.3 | PB 25.10.18 | SB 1.4.1.10, SB 1.4.1.11, SB 1.4.1.12, SB 1.4.1.14, SB 1.4.1.17 | SA 6.1 | SSS 16.9.11, SSS 16.29.6"
+Kosala,Kosala (E. UP),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),high,0,0,0,0,0,2,0,1,0,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,6,"SB 1.4.1.17, SB 13.5.4.4 | SA 6.1 | GB 1.2.10 | SSS 16.9.13, SSS 16.29.6"
+Magadha,Magadha (south Bihar),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),medium,0,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,5,"AVŚ 5.22.14, AVŚ 15.1.8 | SA 7.14 | VGS 10.17 | BDS 1.1.2.13"
+Kāśi,Kāśi (Varanasi),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),medium,0,0,0,0,0,2,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,5,"SB 13.5.4.21, SB 14.6.8.2 | SA 6.1 | GB 1.2.10 | SSS 16.29.6"
+Aṅga,Aṅga (east Bihar),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),high,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,3,AVŚ 5.22.14 | GB 1.2.10 | BDS 1.1.2.13
+Puṇḍra,Puṇḍras (people) - N. Bengal,people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),high,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,2,SSS 15.26.1 | BDS 1.1.2.14
+Kīkaṭa,Kīkaṭas - usually equated with Magadha (Bihar),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),medium,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,RV 3.53.14
+Sadānīrā,Gandak river,river,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),high,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,SB 1.4.1.14
+Vaṅga,Vaṅga (Bengal),people,5 Eastern Gaṅgā (E. UP / Bihar / Bengal),medium,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,BDS 1.1.2.14
+Niṣāda,Niṣādas (forest/hill peoples) - mostly central India,people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),low,0,0,2,0,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,1,12,"MS 2.2.4, MS 2.9.5 | PB 16.6.8 | KB 25.13.25, KB 25.13.26 | BDS 1.8.16.7, BDS 1.8.16.11, BDS 1.8.16.13, BDS 1.9.17.3, BDS 2.2.3.29 | VDS 18.8"
+Cedi,Cedis (people) - Bundelkhand,people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,"RV 8.5.37, RV 8.5.38"
+Kaliṅga,Kaliṅga (Odisha),people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,"BDS 1.1.2.14, BDS 1.1.2.15"
+Pāriyātra,Western Vindhyas / Aravalli,mountain,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,BDS 1.1.2.9 | VDS 1.8
+Vindhya,Vindhya range,mountain,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,VDS 1.9
+Avanti,Avanti (Malwa / Ujjain),people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,BDS 1.1.2.13
+Surāṣṭra,Saurashtra (Gujarat),people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),medium,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,BDS 1.1.2.13
+Narmadā,Narmada,river,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Niṣadha,Niṣadhas - Narwar (Madhya Pradesh); Nala Naiṣadha,people,6 Central & West India (Vindhya / Narmadā / Gujarat / Kaliṅga),high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Vidarbha,Vidarbha (E. Maharashtra),people,7 Deccan / South,high,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,"SB 14.5.5.22, SB 14.7.3.28"
+Andhra,Andhras (people) - Godavari/Krishna,people,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,SSS 15.26.1
+Śabara,Śabaras (people) - E. Deccan,people,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,SSS 15.26.1
+Dakṣiṇāpatha,The Deccan ('southern road'),place,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,BDS 1.1.2.13
+Mūtiba,Mūtibas - southern 'outcaste' people (location unknown),people,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,SSS 15.26.1
+Pulinda,Pulindas (people) - Vindhya/Deccan,people,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Cera,Ceras - Kerala,people,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Pāṇḍya,Pāṇḍyas - Tamil country,people,7 Deccan / South,high,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Samudra,Ocean / sea - often the cosmic or heavenly ocean,water,9 Indeterminate,low,158,25,52,76,11,36,5,2,5,14,0,1,13,10,3,2,6,2,6,4,3,0,0,3,2,439,"RV 1.8.7, RV 1.11.1, RV 1.19.7, RV 1.19.8, RV 1.25.7 | SV 18, SV 137, SV 197, SV 517, SV 518 | MS 1.1.8, MS 1.2.12, MS 1.2.18, MS 1.3.1, MS 1.3.36 | AVŚ 1.3.8, AVŚ 1.13.3, AVŚ 1.32.3, AVŚ 2.2.3, AVŚ 2.3.4 | PB 1.4.11, PB 1.9.1, PB 5.3.4, PB 5.8.6, PB 6.4.4 | SB 1.1.3.4, SB 1.6.3.11, SB 1.8.1.2, SB 1.8.1.5, SB 2.2.4.11 | KB 2.8.17, KB 2.8.19, KB 3.1.12, KB 25.1.11, KB 25.1.12 | SA 7.19, SA 10.7 | ChU 2.4.1, ChU 2.17.1, ChU 3.19.2, ChU 4.6.3, ChU 6.10.1 | GB 1.1.3, GB 1.1.7, GB 1.1.7, GB 1.1.7, GB 1.2.1 | SvU 4.4 | AsvSS 1.11.8, AsvSS 2.12.2, AsvSS 2.13.7, AsvSS 3.7.8, AsvSS 3.11.6 | SSS 4.8.6, SSS 4.11.6, SSS 5.9.16, SSS 6.12.24, SSS 8.9.6 | VaitS 2.2.1, VaitS 3.2.12, VaitS 3.4.1 | AsvGS 2.4, AsvGS 3.4 | SGS 3.4.0, SGS 4.10.1, SGS 4.14.3, SGS 4.15.0, SGS 4.18.5 | JGS 1.4, JGS 2.1 | KausS 1.3.3, KausS 1.6.17, KausS 3.1.38, KausS 9.6.6, KausS 13.6.2 | MGS 1.11.22, MGS 1.13.15, MGS 2.8.6, MGS 2.11.18 | VGS 1.31, VGS 4.2, VGS 15.9 | BDS 1.1.2.4, BDS 1.5.11.41, BDS 2.1.2.2 | VDS 8.15, VDS 23.31"
